@@ -153,10 +153,10 @@ const LOGOS = [
   { name: "Python",     label: "Python", src: "https://svgl.app/library/python.svg",     gradient: "from-blue-400/70 via-sky-300/60 to-yellow-300/60" },
   { name: "HTML5",      label: "HTML5",  src: "logos/html5.png", blend: true,                       gradient: "from-orange-500/70 via-orange-400/60 to-red-400/60" },
   { name: "CSS3",       label: "CSS3",   src: "logos/css3.png",  blend: true,                       gradient: "from-blue-500/70 via-sky-400/60 to-cyan-300/60" },
-  { name: "JavaScript", label: "JS",     src: "https://svgl.app/library/javascript.svg", gradient: "from-yellow-300/70 via-amber-300/60 to-yellow-200/60" },
-  { name: "TypeScript", label: "TS",     src: "https://svgl.app/library/typescript.svg", gradient: "from-blue-500/70 via-sky-400/60 to-indigo-300/60" },
+  { name: "JavaScript", label: "JS",     src: "https://svgl.app/library/javascript.svg", knockout: "light", gradient: "from-yellow-300/70 via-amber-300/60 to-yellow-200/60" },
+  { name: "TypeScript", label: "TS",     src: "https://svgl.app/library/typescript.svg", knockout: "dark", gradient: "from-blue-500/70 via-sky-400/60 to-indigo-300/60" },
   { name: "Rust",       label: "Rust",   src: "https://svgl.app/library/rust.svg",       gradient: "from-orange-500/70 via-amber-400/60 to-stone-300/60" },
-  { name: "Ubuntu",     label: "Ubuntu", src: "https://svgl.app/library/ubuntu.svg",     gradient: "from-orange-500/70 via-rose-400/60 to-purple-400/60" },
+  { name: "Ubuntu",     label: "Ubuntu", src: "https://svgl.app/library/ubuntu.svg",     knockout: "dark", gradient: "from-orange-500/70 via-rose-400/60 to-purple-400/60" },
   { name: "Solidity",   label: "Solidity", src: "https://svgl.app/library/solidity.svg", gradient: "from-slate-400/70 via-zinc-300/60 to-stone-200/60" },
 ];
 
@@ -170,7 +170,13 @@ function LogoCard({ logo }) {
           alt={logo.name}
           className={
             "relative z-10 max-h-8 sm:max-h-9 max-w-[55%] object-contain transition duration-300 " +
-            (logo.blend ? "mix-blend-multiply group-hover:scale-110" : "group-hover:scale-110 group-hover:drop-shadow-[0_6px_14px_rgba(15,23,42,0.22)]")
+            (logo.blend
+              ? "mix-blend-multiply"
+              : logo.knockout === "dark"
+                ? "group-hover:[filter:grayscale(1)_invert(1)_brightness(3)] group-hover:mix-blend-screen"
+                : logo.knockout === "light"
+                  ? "group-hover:[filter:grayscale(1)_brightness(3)]"
+                  : "group-hover:brightness-0 group-hover:invert")
           }
         />
       ) : (
