@@ -77,8 +77,6 @@ const projectMediaClass = (project) => project?.frame === "wide"
   : "block w-full h-full object-cover";
 const projectPageUrl = (id) => `pages/project.html?id=${id}`;
 const JOURNAL_PROJECT_MATCHES = [
-  ["defend", "defend-discover"],
-  ["cartridge", "cartridge"],
   ["omnisect", "omnisect"],
   ["taskrypt", "taskrypt"],
   ["vaultx", "vaultx"],
@@ -182,8 +180,6 @@ function ProjectMedia({ src, label, className = "block w-full h-full object-cove
 }
 
 const PROJECT_PREVIEWS = [
-  { label: "Defend and Discover", cover: "previews/videos/defend-discover.mp4" },
-  { label: "Cartridge",           cover: "previews/videos/cartridge-10s.mp4" },
   { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
   { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
   { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4", frame: "wide" },
@@ -488,18 +484,6 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
 // ----- 2. Selected work (case studies, clickable → lightbox) -----
 const SELECTED_WORK = [
   {
-    id: "defend-discover", title: "Defend and Discover", role: "Electron desktop launcher", year: "2026",
-    tags: ["Electron", "Desktop", "Tools"],
-    cover: "previews/videos/defend-discover.mp4",
-    summary: "A desktop control hub that launches the local defense and discovery tools from one polished Electron interface, tying VaultX, RV Scan, and Cartridge into a single workflow.",
-  },
-  {
-    id: "cartridge", title: "Cartridge", role: "D&D companion app", year: "2026",
-    tags: ["Desktop", "Tools", "D&D"],
-    cover: "previews/videos/cartridge-10s.mp4",
-    summary: "A companion desktop app bundled into Defend and Discover as another focused utility inside the local toolkit.",
-  },
-  {
     id: "vaultx", title: "VaultX", role: "Encrypted password manager", year: "2026",
     tags: ["Python", "Security", "Desktop"],
     cover: "previews/videos/vaultx-10s.mp4",
@@ -509,7 +493,7 @@ const SELECTED_WORK = [
     id: "rvscan", title: "RV Scan", role: "Rust malware scanner", year: "2026",
     tags: ["Rust", "YARA-X", "Iced"],
     cover: "previews/videos/rvscan-10s.mp4",
-    summary: "A Rust-powered desktop scanner with signature checks, YARA-X rules, scan history, and quarantine workflow. It is packaged inside Defend and Discover as the defensive utility.",
+    summary: "A Rust-powered desktop scanner with signature checks, YARA-X rules, scan history, and quarantine workflow.",
   },
   {
     id: "omnisect", title: "Omnisect", role: "Recon automation platform", year: "2026",
@@ -593,8 +577,6 @@ function SelectedWork({ projects = SELECTED_WORK }) {
 }
 
 const JOURNAL = [
-  { title: "Defend and Discover ties the desktop tools together", status: "Shipped",     summary: "Electron launcher with VaultX, RV Scan, and Cartridge surfaced from one control panel.", date: "May 2026", img: "previews/videos/defend-discover.mp4", projectId: "defend-discover" },
-  { title: "Cartridge joins the D&D toolkit",                     status: "Shipped",     summary: "A companion desktop app now shown as its own portfolio project and bundled utility.",    date: "May 2026", img: "previews/videos/cartridge-10s.mp4", projectId: "cartridge" },
   { title: "Omnisect turns recon into a dashboard",                status: "Shipped",     summary: "Authorized attack-surface mapping with targets, findings, history, and reports.", date: "May 2026",     img: "previews/videos/omnisect-10s.mp4", projectId: "omnisect" },
   { title: "Taskrypt packages bounties around escrow",             status: "In progress", summary: "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", date: "Now building", img: "previews/videos/taskrypt-10s.mp4", projectId: "taskrypt" },
   { title: "VaultX keeps the password workflow local",             status: "Shipped",     summary: "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", date: "May 2026",     img: "previews/videos/vaultx-10s.mp4", projectId: "vaultx" },
@@ -650,7 +632,7 @@ function JournalSection({ journal = JOURNAL }) {
 // ----- exported wrapper -----
 const PORTFOLIO_STATS = [
   { num: "6",       label: "Projects featured in this portfolio" },
-  { num: "3",       label: "Tools bundled inside Defend and Discover" },
+  { num: "4",       label: "Security-focused tools" },
   { num: "5",       label: "Main languages across the builds" },
   { num: "100%",    label: "Recorded from real project assets" },
 ];
@@ -674,10 +656,6 @@ function StatsSection({ stats = PORTFOLIO_STATS }) {
 }
 
 const FAQS = [
-  { q: "What is Defend and Discover?",
-    a: "Defend and Discover is an Electron desktop hub for the local tools VaultX, RV Scan, and Cartridge. It gives them one clean launch surface." },
-  { q: "What is Cartridge?",
-    a: "Cartridge is another app inside the Defend and Discover toolkit. The portfolio now gives it its own project entry and preview recording." },
   { q: "What is Omnisect for?",
     a: "Omnisect is for authorized reconnaissance. It organizes target setup, scan phases, findings, history, and reporting into one dashboard." },
   { q: "What is Taskrypt?",

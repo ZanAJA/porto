@@ -1,46 +1,6 @@
 {
   "projects": [
     {
-      "id": "defend-discover",
-      "title": "Defend and Discover",
-      "role": "Electron desktop launcher",
-      "year": "2026",
-      "tags": ["Electron", "Desktop", "Tools"],
-      "archiveTags": ["Desktop"],
-      "cover": "previews/videos/defend-discover.mp4",
-      "summary": "A desktop control hub that launches VaultX, RV Scan, and Cartridge from one polished Electron interface.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Electron / Node / HTML / CSS" },
-      "sections": [
-        { "title": "The goal", "body": "Defend and Discover brings the local security tools into one place, so the portfolio can show the toolkit as a connected workflow." },
-        { "title": "How it works", "body": "The launcher uses an Electron shell, a renderer UI, and a preload bridge to start the bundled apps while keeping the front end clean and contained." },
-        { "title": "What it includes", "body": "VaultX handles password vault workflows, RV Scan handles defensive scanning and review, and Cartridge adds another focused desktop utility to the D&D toolkit." }
-      ],
-      "stats": [["3", "bundled tools"], ["1", "launcher shell"], ["2026", "current build"]],
-      "gallery": ["previews/videos/defend-discover.mp4", "previews/videos/cartridge-10s.mp4", "previews/videos/vaultx-10s.mp4", "previews/videos/rvscan-10s.mp4"],
-      "quote": { "text": "A single launcher for the tools I keep building locally.", "author": "Build note" },
-      "next": "cartridge"
-    },
-    {
-      "id": "cartridge",
-      "title": "Cartridge",
-      "role": "D&D companion app",
-      "year": "2026",
-      "tags": ["Desktop", "Tools", "D&D"],
-      "archiveTags": ["Desktop"],
-      "cover": "previews/videos/cartridge-10s.mp4",
-      "summary": "A companion desktop app bundled into Defend and Discover as another focused utility inside the local toolkit.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Desktop app / D&D toolkit / local workflow" },
-      "sections": [
-        { "title": "The goal", "body": "Cartridge extends Defend and Discover with another app-level utility, making the launcher feel more like a growing toolkit instead of a two-app demo." },
-        { "title": "How it fits", "body": "It sits beside VaultX and RV Scan as one of the apps available from the D&D launcher, keeping the portfolio focused on the real tools in the workspace." },
-        { "title": "Preview source", "body": "The preview comes from the real Cartridge recording." }
-      ],
-      "stats": [["D&D", "bundled app"], ["desktop", "workflow"], ["real", "recording"]],
-      "gallery": ["previews/videos/cartridge-10s.mp4", "previews/videos/defend-discover.mp4"],
-      "quote": { "text": "D&D keeps growing as the tools get packaged together.", "author": "Build note" },
-      "next": "vaultx"
-    },
-    {
       "id": "vaultx",
       "title": "VaultX",
       "role": "Encrypted password manager",
@@ -56,7 +16,7 @@
         { "title": "Portfolio preview", "body": "The preview uses the real VaultX recording, not a recreated mock screen." }
       ],
       "stats": [["video", "real capture"], ["5", "main views"], ["local", "vault workflow"]],
-      "gallery": ["previews/videos/vaultx-10s.mp4", "previews/videos/defend-discover.mp4"],
+      "gallery": ["previews/videos/vaultx-10s.mp4"],
       "quote": { "text": "The password workflow stays local and visible.", "author": "Build note" },
       "next": "rvscan"
     },
@@ -71,13 +31,13 @@
       "summary": "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
       "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Rust / Iced / YARA-X / SQLite" },
       "sections": [
-        { "title": "The goal", "body": "RV Scan is the defensive tool inside Defend and Discover: a fast local scanner built around Rust and rule-based detection." },
+        { "title": "The goal", "body": "RV Scan is a fast local scanner built around Rust and rule-based detection." },
         { "title": "Core pieces", "body": "The project includes signatures, YARA rules, scan history, and quarantine logic so results can move from detection to review." },
         { "title": "Preview source", "body": "The preview comes from the real RV Scan recording." }
       ],
       "stats": [["Rust", "engine"], ["YARA-X", "rules"], ["SQLite", "history"]],
-      "gallery": ["previews/videos/rvscan-10s.mp4", "previews/videos/defend-discover.mp4"],
-      "quote": { "text": "The scanner side of the defense toolkit.", "author": "Build note" },
+      "gallery": ["previews/videos/rvscan-10s.mp4"],
+      "quote": { "text": "The scanner side of my defensive tooling.", "author": "Build note" },
       "next": "omnisect"
     },
     {
@@ -162,12 +122,10 @@
       "stats": [["local", "no cloud"], ["SQLite", "chat history"], ["Ollama", "model runtime"]],
       "gallery": ["previews/videos/lyra.mp4"],
       "quote": { "text": "Your AI conversation stays on your machine, full stop.", "author": "Build note" },
-      "next": "defend-discover"
+      "next": "vaultx"
     }
   ],
   "journal": [
-    { "title": "Defend and Discover ties the desktop tools together", "status": "Shipped", "summary": "Electron launcher with VaultX, RV Scan, and Cartridge surfaced from one control panel.", "date": "May 2026", "img": "previews/videos/defend-discover.mp4", "projectId": "defend-discover" },
-    { "title": "Cartridge joins the D&D toolkit", "status": "Shipped", "summary": "A companion desktop app now shown as its own portfolio project and bundled utility.", "date": "May 2026", "img": "previews/videos/cartridge-10s.mp4", "projectId": "cartridge" },
     { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-10s.mp4", "projectId": "omnisect" },
     { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
     { "title": "Evince identifies and solves CTF crypto", "status": "Shipped", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
@@ -175,8 +133,8 @@
     { "title": "VaultX keeps the password workflow local", "status": "Shipped", "summary": "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", "date": "May 2026", "img": "previews/videos/vaultx-10s.mp4", "projectId": "vaultx" }
   ],
   "stats": [
-    { "num": "8", "label": "Projects featured in this portfolio" },
-    { "num": "3", "label": "Tools bundled inside Defend and Discover" },
+    { "num": "6", "label": "Projects featured in this portfolio" },
+    { "num": "4", "label": "Security-focused tools" },
     { "num": "5", "label": "Main languages across the builds" },
     { "num": "100%", "label": "Recorded from real project assets" }
   ]

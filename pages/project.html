@@ -55,42 +55,6 @@ const PROJECTS = {};
 
 Object.keys(PROJECTS).forEach((key) => delete PROJECTS[key]);
 Object.assign(PROJECTS, {
-  "defend-discover": {
-    title: "Defend and Discover",
-    role: "Electron desktop launcher",
-    year: "2026",
-    tags: ["Electron", "Desktop", "Tools"],
-    cover: "../previews/videos/defend-discover.mp4",
-    summary: "A desktop control hub that launches VaultX, RV Scan, and Cartridge from one polished Electron interface.",
-    meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Electron / Node / HTML / CSS" },
-    sections: [
-      { title: "The goal", body: "Defend and Discover brings the local security tools into one place, so the portfolio can show the toolkit as a connected workflow." },
-      { title: "How it works", body: "The launcher uses an Electron shell, a renderer UI, and a preload bridge to start the bundled apps while keeping the front end clean and contained." },
-      { title: "What it includes", body: "VaultX handles password vault workflows, RV Scan handles defensive scanning and review, and Cartridge adds another focused desktop utility to the D&D toolkit." },
-    ],
-    stats: [["3", "bundled tools"], ["1", "launcher shell"], ["2026", "current build"]],
-    gallery: ["../previews/videos/defend-discover.mp4", "../previews/videos/cartridge-10s.mp4", "../previews/videos/vaultx-10s.mp4", "../previews/videos/rvscan-10s.mp4"],
-    quote: { text: "A single launcher for the tools I keep building locally.", author: "Build note" },
-    next: "cartridge",
-  },
-  cartridge: {
-    title: "Cartridge",
-    role: "D&D companion app",
-    year: "2026",
-    tags: ["Desktop", "Tools", "D&D"],
-    cover: "../previews/videos/cartridge-10s.mp4",
-    summary: "A companion desktop app bundled into Defend and Discover as another focused utility inside the local toolkit.",
-    meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Desktop app / D&D toolkit / local workflow" },
-    sections: [
-      { title: "The goal", body: "Cartridge extends Defend and Discover with another app-level utility, making the launcher feel more like a growing toolkit instead of a two-app demo." },
-      { title: "How it fits", body: "It sits beside VaultX and RV Scan as one of the apps available from the D&D launcher, keeping the portfolio focused on the real tools in the workspace." },
-      { title: "Preview source", body: "The preview comes from the real Cartridge recording." },
-    ],
-    stats: [["D&D", "bundled app"], ["desktop", "workflow"], ["real", "recording"]],
-    gallery: ["../previews/videos/cartridge-10s.mp4", "../previews/videos/defend-discover.mp4"],
-    quote: { text: "D&D keeps growing as the tools get packaged together.", author: "Build note" },
-    next: "vaultx",
-  },
   vaultx: {
     title: "VaultX",
     role: "Encrypted password manager",
@@ -105,7 +69,7 @@ Object.assign(PROJECTS, {
       { title: "Portfolio preview", body: "The preview uses the real VaultX recording, not a recreated mock screen." },
     ],
     stats: [["video", "real capture"], ["5", "main views"], ["local", "vault workflow"]],
-    gallery: ["../previews/videos/vaultx-10s.mp4", "../previews/videos/defend-discover.mp4"],
+    gallery: ["../previews/videos/vaultx-10s.mp4"],
     quote: { text: "The password workflow stays local and visible.", author: "Build note" },
     next: "rvscan",
   },
@@ -118,13 +82,13 @@ Object.assign(PROJECTS, {
     summary: "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Rust / Iced / YARA-X / SQLite" },
     sections: [
-      { title: "The goal", body: "RV Scan is the defensive tool inside Defend and Discover: a fast local scanner built around Rust and rule-based detection." },
+      { title: "The goal", body: "RV Scan is a fast local scanner built around Rust and rule-based detection." },
       { title: "Core pieces", body: "The project includes signatures, YARA rules, scan history, and quarantine logic so results can move from detection to review." },
       { title: "Preview source", body: "The preview comes from the real RV Scan recording." },
     ],
     stats: [["Rust", "engine"], ["YARA-X", "rules"], ["SQLite", "history"]],
-    gallery: ["../previews/videos/rvscan-10s.mp4", "../previews/videos/defend-discover.mp4"],
-    quote: { text: "The scanner side of the defense toolkit.", author: "Build note" },
+    gallery: ["../previews/videos/rvscan-10s.mp4"],
+    quote: { text: "The scanner side of my defensive tooling.", author: "Build note" },
     next: "omnisect",
   },
   omnisect: {
@@ -201,7 +165,7 @@ Object.assign(PROJECTS, {
     stats: [["local", "no cloud"], ["SQLite", "chat history"], ["Ollama", "model runtime"]],
     gallery: ["../previews/videos/lyra.mp4"],
     quote: { text: "Your AI conversation stays on your machine, full stop.", author: "Build note" },
-    next: "defend-discover",
+    next: "vaultx",
   },
 });
 
@@ -243,8 +207,8 @@ async function loadProjectData() {
 }
 
 function renderProject() {
-const id = new URLSearchParams(location.search).get('id') || 'defend-discover';
-const p = PROJECTS[id] || PROJECTS["defend-discover"];
+const id = new URLSearchParams(location.search).get('id') || 'vaultx';
+const p = PROJECTS[id] || PROJECTS["vaultx"];
 document.title = `${p.title} - Aldin Izyan Noor`;
 
 const tagsHtml = p.tags.map(t =>
@@ -329,13 +293,13 @@ document.getElementById('root').innerHTML = `
 
   <!-- Next project -->
   <section class="rounded-[32px] overflow-hidden bg-white border border-slate-200/60 mb-16 fade-up">
-    <a href="project.html?id=${nextP ? p.next : 'defend-discover'}" class="group flex flex-col md:flex-row items-stretch">
+    <a href="project.html?id=${nextP ? p.next : 'vaultx'}" class="group flex flex-col md:flex-row items-stretch">
       <div class="md:w-1/2 ${frameClass(nextP ? nextP.cover : p.cover, nextP || p)} overflow-hidden">
         ${mediaHtml(nextP ? nextP.cover : p.cover, nextP ? nextP.title : p.title, `block w-full h-full ${fitClass(nextP ? nextP.cover : p.cover, nextP || p)} transition-transform duration-700 group-hover:scale-[1.03]`)}
       </div>
       <div class="md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
         <div class="text-[11px] font-semibold uppercase tracking-[0.3em] text-slate-400 mb-3">Next case study</div>
-        <h3 class="font-display text-[32px] md:text-[44px] leading-[1.05] tracking-tight font-medium mb-3">${nextP ? nextP.title : 'Defend and Discover'}</h3>
+        <h3 class="font-display text-[32px] md:text-[44px] leading-[1.05] tracking-tight font-medium mb-3">${nextP ? nextP.title : 'VaultX'}</h3>
         <p class="text-[13px] text-slate-500 mb-6">${nextP ? nextP.role + ' · ' + nextP.year : ''}</p>
         <span class="inline-flex items-center gap-2 text-[13px] font-semibold text-[#0a1b33] group-hover:gap-3 transition-all">
           Read next
