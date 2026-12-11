@@ -185,7 +185,6 @@ const PROJECT_PREVIEWS = [
   { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4", frame: "wide" },
   { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
   { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
-  { label: "Lyra",                cover: "previews/videos/lyra.mp4",          frame: "wide" },
 ];
 
 const CERTIFICATES = [
@@ -516,13 +515,6 @@ const SELECTED_WORK = [
     cover: "previews/videos/evince.mp4",
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
   },
-  {
-    id: "lyra", title: "Lyra", role: "Local AI chatbot", year: "2026",
-    tags: ["Python", "AI", "FastAPI"],
-    frame: "wide",
-    cover: "previews/videos/lyra.mp4",
-    summary: "A fully local AI chatbot — no cloud, no API keys, no data leaving your machine. Runs LLMs on your own hardware via Ollama.",
-  },
 ];
 
 function SelectedWork({ projects = SELECTED_WORK }) {
@@ -631,7 +623,7 @@ function JournalSection({ journal = JOURNAL }) {
 
 // ----- exported wrapper -----
 const PORTFOLIO_STATS = [
-  { num: "6",       label: "Projects featured in this portfolio" },
+  { num: "5",       label: "Projects featured in this portfolio" },
   { num: "4",       label: "Security-focused tools" },
   { num: "5",       label: "Main languages across the builds" },
   { num: "100%",    label: "Recorded from real project assets" },

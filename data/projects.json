@@ -101,27 +101,6 @@
       "stats": [["300+", "detected formats"], ["WebGPU", "hash acceleration"], ["3", "main workspaces"]],
       "gallery": ["previews/videos/evince.mp4"],
       "quote": { "text": "Identify, crack, and solve without sending anything to the cloud.", "author": "Build note" },
-      "next": "lyra"
-    },
-    {
-      "id": "lyra",
-      "title": "Lyra",
-      "role": "Local AI chatbot",
-      "year": "2026",
-      "tags": ["Python", "AI", "FastAPI"],
-      "archiveTags": ["AI"],
-      "frame": "wide",
-      "cover": "previews/videos/lyra.mp4",
-      "summary": "A fully local AI chatbot — no cloud, no API keys, no data leaving your machine. Runs LLMs on your own hardware via Ollama.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Python / FastAPI / SQLite / Ollama / HTML" },
-      "sections": [
-        { "title": "The goal", "body": "Lyra keeps AI conversations private. The model runs on your hardware via Ollama, the backend is FastAPI, and chat history stays in a local SQLite database." },
-        { "title": "Features", "body": "Supports multiple local LLMs (Llama 3.2, Mistral, Phi3, and others), streaming responses, chat search, rename, pin, and export. A share mode opens a temporary Cloudflare tunnel with password protection and rate limiting for testers." },
-        { "title": "Performance modes", "body": "Lite and Eco modes let you tune resource usage, and models are switchable from Settings without restarting the server." }
-      ],
-      "stats": [["local", "no cloud"], ["SQLite", "chat history"], ["Ollama", "model runtime"]],
-      "gallery": ["previews/videos/lyra.mp4"],
-      "quote": { "text": "Your AI conversation stays on your machine, full stop.", "author": "Build note" },
       "next": "vaultx"
     }
   ],
@@ -129,11 +108,10 @@
     { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-10s.mp4", "projectId": "omnisect" },
     { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
     { "title": "Evince identifies and solves CTF crypto", "status": "Shipped", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
-    { "title": "Lyra runs AI chat entirely on your hardware", "status": "Shipped", "summary": "Local LLM chatbot via Ollama with FastAPI backend, SQLite history, and optional Cloudflare share tunnel.", "date": "May 2026", "img": "previews/videos/lyra.mp4", "projectId": "lyra" },
     { "title": "VaultX keeps the password workflow local", "status": "Shipped", "summary": "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", "date": "May 2026", "img": "previews/videos/vaultx-10s.mp4", "projectId": "vaultx" }
   ],
   "stats": [
-    { "num": "6", "label": "Projects featured in this portfolio" },
+    { "num": "5", "label": "Projects featured in this portfolio" },
     { "num": "4", "label": "Security-focused tools" },
     { "num": "5", "label": "Main languages across the builds" },
     { "num": "100%", "label": "Recorded from real project assets" }
