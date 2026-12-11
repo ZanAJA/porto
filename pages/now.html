@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Now - Aldin Izyan Noor</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif; --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif; }
+  html { background: #f9fafb; }
+  body { font-family: var(--font-sans); background: #f9fafb; color: #0a1b33; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: var(--font-display); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-up { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+</style>
+</head>
+<body class="min-h-screen">
+<script src="../assets/page-loader.js"></script>
+<header class="sticky top-0 z-40 backdrop-blur-md bg-[rgba(249,250,251,0.78)] border-b border-slate-200/60">
+  <div class="max-w-[1000px] mx-auto px-4 sm:px-6 md:px-10 py-3 flex items-center justify-between gap-4">
+    <a href="/" class="text-[12px] font-semibold text-slate-500 hover:text-[#0a1b33]">Back to home</a>
+    <a href="/" class="inline-flex items-center gap-2 font-display text-[15px] font-semibold tracking-tight">
+      <span class="w-7 h-7 rounded-full bg-white border border-slate-200 shadow-sm grid place-items-center text-[12px]">Z</span>
+      Aldin Izyan Noor
+    </a>
+    <a href="mailto:izyannoor123@gmail.com" class="inline-flex items-center gap-1.5 bg-[#0a152d] text-white text-[12px] font-semibold rounded-full px-4 py-2">Get in touch</a>
+  </div>
+</header>
+
+<main class="max-w-[1000px] mx-auto px-4 sm:px-6 md:px-10 py-14 md:py-20">
+  <section class="fade-up mb-12">
+    <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-[0.3em] mb-6 block">/ now</span>
+    <h1 class="font-display text-[48px] md:text-[76px] leading-[0.95] tracking-tight font-medium max-w-3xl">Current build focus.</h1>
+    <p class="mt-6 max-w-2xl text-[16px] leading-relaxed text-slate-600">
+      The portfolio is being shaped around the real projects in my workspace: Defend and Discover, Cartridge, Omnisect, and Taskrypt.
+    </p>
+  </section>
+
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <div class="bg-white border border-slate-200/70 rounded-2xl p-6 fade-up" style="animation-delay:0.05s">
+      <div class="text-[10px] font-semibold uppercase tracking-[0.22em] text-slate-400 mb-4">Working on</div>
+      <ul class="space-y-3 text-[14px] leading-relaxed text-slate-600">
+        <li>Replacing placeholder case studies with Defend and Discover, Cartridge, VaultX, RV Scan, Omnisect, and Taskrypt.</li>
+        <li>Using real project video previews that loop within the first 10 seconds.</li>
+        <li>Cleaning portfolio copy so it reads like a developer portfolio instead of a design studio template.</li>
+      </ul>
+    </div>
+    <div class="bg-[#0a152d] text-white rounded-2xl p-6 fade-up" style="animation-delay:0.1s">
+      <div class="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/40 mb-4">Next</div>
+      <ul class="space-y-3 text-[14px] leading-relaxed text-white/70">
+        <li>Add real repo links once the projects are ready to publish.</li>
+        <li>Replace any native-app placeholder capture with true recordings if desktop recording becomes available.</li>
+        <li>Polish mobile spacing after the content is final.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="max-w-[1000px] mx-auto px-4 sm:px-6 md:px-10 py-8 flex items-center justify-between text-[12px] text-slate-500 border-t border-slate-200/60">
+  <span>© 2026 Aldin Izyan Noor</span>
+  <a href="/" class="hover:text-[#0a1b33]">Back to home</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 560px; height: 440px; overflow: hidden; background: #050510; font-family: -apple-system, 'Segoe UI', sans-serif; color: rgba(255,255,255,0.85); }
+body {
+  background-image:
+    radial-gradient(ellipse at 25% -5%, rgba(68,85,255,0.28) 0%, transparent 52%),
+    radial-gradient(ellipse at 80% 8%, rgba(110,55,210,0.16) 0%, transparent 40%);
+}
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 13px 20px; border-bottom: 1px solid rgba(255,255,255,0.055);
+}
+.logo { display: flex; align-items: center; gap: 8px; }
+.logo-icon {
+  width: 27px; height: 27px; border-radius: 7px;
+  background: rgba(68,85,255,0.18); border: 1px solid rgba(68,85,255,0.32);
+  display: flex; align-items: center; justify-content: center; font-size: 13px;
+}
+.logo-text { font-size: 14px; font-weight: 700; letter-spacing: -0.02em; }
+.logo-text span { color: #6677ff; }
+.nav-links { display: flex; align-items: center; gap: 16px; }
+.nl { font-size: 11px; color: rgba(255,255,255,0.35); cursor: pointer; }
+.nl.active { color: rgba(255,255,255,0.82); }
+.wallet {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 600; padding: 5px 11px; border-radius: 8px;
+  background: rgba(68,85,255,0.13); border: 1px solid rgba(68,85,255,0.28); color: #8899ff;
+}
+.wdot { width: 6px; height: 6px; border-radius: 50%; background: #00cc66; }
+.body { padding: 13px 20px; }
+.filter-row { display: flex; gap: 7px; margin-bottom: 13px; align-items: center; }
+.fb {
+  font-size: 10px; font-weight: 600; padding: 5px 11px;
+  border-radius: 99px; cursor: pointer; letter-spacing: -0.01em;
+}
+.fb.on  { background: rgba(68,85,255,0.13); border: 1px solid rgba(68,85,255,0.28); color: #8899ff; }
+.fb.off { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.07); color: rgba(255,255,255,0.32); }
+.post-btn {
+  margin-left: auto; font-size: 10px; font-weight: 700; padding: 6px 14px;
+  border-radius: 8px; background: rgba(68,85,255,0.18); border: 1px solid rgba(68,85,255,0.35); color: #8899ff;
+}
+.cards { display: flex; flex-direction: column; gap: 8px; }
+.card {
+  background: rgba(255,255,255,0.028); border: 1px solid rgba(255,255,255,0.065);
+  border-radius: 12px; padding: 11px 14px;
+  display: flex; align-items: center; gap: 11px;
+}
+.cicon {
+  width: 35px; height: 35px; border-radius: 9px; flex-shrink: 0;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.065);
+  display: flex; align-items: center; justify-content: center; font-size: 15px;
+}
+.cinfo { flex: 1; min-width: 0; }
+.ctitle {
+  font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.82);
+  letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cmeta { font-size: 9px; color: rgba(255,255,255,0.28); margin-top: 2px; display: flex; gap: 7px; }
+.sbadge {
+  font-size: 8px; font-weight: 700; padding: 2px 7px;
+  border-radius: 99px; letter-spacing: 0.07em; flex-shrink: 0;
+}
+.st-open  { background: rgba(0,204,102,0.09);  border: 1px solid rgba(0,204,102,0.22);  color: #00cc66; }
+.st-claim { background: rgba(255,170,0,0.09);  border: 1px solid rgba(255,170,0,0.22);  color: #ffaa00; }
+.st-sub   { background: rgba(42,167,255,0.09); border: 1px solid rgba(42,167,255,0.22); color: #2aa7ff; }
+.st-paid  { background: rgba(68,85,255,0.1);   border: 1px solid rgba(68,85,255,0.25);  color: #8899ff; }
+.reward { text-align: right; flex-shrink: 0; }
+.ramt { font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.82); letter-spacing: -0.02em; }
+.rtok { font-size: 8px; color: rgba(255,255,255,0.25); margin-top: 1px; }
+</style>
+</head>
+<body>
+<div class="nav">
+  <div class="logo">
+    <div class="logo-icon">📋</div>
+    <div class="logo-text">Task<span>rypt</span></div>
+  </div>
+  <div class="nav-links">
+    <div class="nl active">Bounties</div>
+    <div class="nl">Activity</div>
+    <div class="nl">Docs</div>
+  </div>
+  <div class="wallet"><div class="wdot"></div>0x7f3a…e9c2</div>
+</div>
+<div class="body">
+  <div class="filter-row">
+    <div class="fb on">All</div>
+    <div class="fb off">Open</div>
+    <div class="fb off">Claimed</div>
+    <div class="fb off">Submitted</div>
+    <div class="post-btn">+ Post Bounty</div>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <div class="cicon">🔍</div>
+      <div class="cinfo">
+        <div class="ctitle">Smart contract audit — ERC-4337 paymaster</div>
+        <div class="cmeta"><span>0x4a2b…f8d1</span><span>·</span><span>3d left</span></div>
+      </div>
+      <div class="sbadge st-open">OPEN</div>
+      <div class="reward"><div class="ramt">2.5</div><div class="rtok">ETH</div></div>
+    </div>
+    <div class="card">
+      <div class="cicon">🐛</div>
+      <div class="cinfo">
+        <div class="ctitle">Bug in token vesting contract — edge case</div>
+        <div class="cmeta"><span>0xde90…2a7f</span><span>·</span><span>claimed 2h ago</span></div>
+      </div>
+      <div class="sbadge st-claim">CLAIMED</div>
+      <div class="reward"><div class="ramt">500</div><div class="rtok">USDC</div></div>
+    </div>
+    <div class="card">
+      <div class="cicon">📝</div>
+      <div class="cinfo">
+        <div class="ctitle">Write integration tests for bridge contract</div>
+        <div class="cmeta"><span>0xb77c…3e10</span><span>·</span><span>in review</span></div>
+      </div>
+      <div class="sbadge st-sub">SUBMITTED</div>
+      <div class="reward"><div class="ramt">0.8</div><div class="rtok">ETH</div></div>
+    </div>
+    <div class="card">
+      <div class="cicon">✅</div>
+      <div class="cinfo">
+        <div class="ctitle">Gas optimization — storage layout refactor</div>
+        <div class="cmeta"><span>0x91ff…c4a2</span><span>·</span><span>paid 1d ago</span></div>
+      </div>
+      <div class="sbadge st-paid">PAID</div>
+      <div class="reward"><div class="ramt">1,200</div><div class="rtok">USDC</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

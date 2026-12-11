@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Work archive - Aldin Izyan Noor</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  }
+  html { scroll-behavior: smooth; background: #f9fafb; }
+  body { font-family: var(--font-sans); background: #f9fafb; color: #0a1b33; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: var(--font-display); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-up { animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+</style>
+</head>
+<body class="min-h-screen">
+<script src="../assets/page-loader.js"></script>
+
+<!-- Top nav -->
+<header class="sticky top-0 z-40 backdrop-blur-md bg-[rgba(249,250,251,0.78)] border-b border-slate-200/60">
+  <div class="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 py-3 flex items-center justify-between gap-4">
+    <a href="/" class="inline-flex items-center gap-2 text-[12px] font-semibold text-slate-500 hover:text-[#0a1b33] transition-colors">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to home
+    </a>
+    <a href="/" class="inline-flex items-center gap-2 font-display text-[15px] font-semibold tracking-tight">
+      <span class="w-7 h-7 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-[12px]">Z</span>
+      Aldin Izyan Noor
+    </a>
+    <a href="mailto:izyannoor123@gmail.com" class="inline-flex items-center gap-1.5 bg-[#0a152d] text-white text-[12px] font-semibold rounded-full px-4 py-2 hover:scale-[1.02] transition-transform">
+      Get in touch
+    </a>
+  </div>
+</header>
+
+<main class="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 py-12 md:py-20">
+
+  <!-- Header -->
+  <section class="mb-12 md:mb-16 fade-up">
+    <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-[0.3em] mb-6 block">Archive</span>
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+      <h1 class="font-display text-[44px] md:text-[68px] lg:text-[80px] leading-[0.98] tracking-tight font-medium max-w-3xl">
+        Every project, every year.
+      </h1>
+      <p class="text-[14px] text-slate-500 max-w-sm">
+        Five featured builds from my local workspace: Defend and Discover, its bundled tools, Omnisect, and Taskrypt.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <div class="mb-10 flex flex-wrap items-center gap-2 fade-up" style="animation-delay: 0.1s" id="filters">
+    <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-[#0a152d] text-white border-[#0a152d]">All - 5</button>
+    <button data-filter="Desktop" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Desktop</button>
+    <button data-filter="Security" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Security</button>
+    <button data-filter="Web3" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Web3</button>
+  </div>
+
+  <!-- Grid -->
+  <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-20"></div>
+
+</main>
+
+<footer class="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-10 py-8 flex items-center justify-between text-[12px] text-slate-500 border-t border-slate-200/60">
+  <span>© 2026 Aldin Izyan Noor</span>
+  <a href="/" class="hover:text-[#0a1b33] transition-colors">Back to home →</a>
+</footer>
+
+<script>
+let PROJECTS = [
+  { id: "defend-discover", title: "Defend and Discover", role: "Electron desktop launcher", year: "2026", tags: ["Desktop"],             cover: "../previews/videos/defend-discover.mp4" },
+  { id: "cartridge",       title: "Cartridge",           role: "D&D companion app",       year: "2026", tags: ["Desktop"],             cover: "../previews/videos/cartridge-10s.mp4" },
+  { id: "vaultx",          title: "VaultX",              role: "Encrypted password manager", year: "2026", tags: ["Desktop", "Security"], cover: "../previews/videos/vaultx-10s.mp4" },
+  { id: "rvscan",          title: "RV Scan",             role: "Rust malware scanner",       year: "2026", tags: ["Desktop", "Security"], cover: "../previews/videos/rvscan-10s.mp4" },
+  { id: "omnisect",        title: "Omnisect",            role: "Recon automation platform",  year: "2026", tags: ["Security"],            frame: "wide", cover: "../previews/videos/omnisect-10s.mp4" },
+  { id: "taskrypt",        title: "Taskrypt",            role: "Escrow bounty platform",     year: "2026", tags: ["Web3"],                frame: "wide", cover: "../previews/videos/taskrypt2-13s.mp4" },
+  { id: "evince",          title: "Evince",              role: "CTF cryptography workspace", year: "2026", tags: ["Security", "CTF"],     frame: "wide", cover: "../previews/videos/evince.mp4" },
+  { id: "lyra",            title: "Lyra",                role: "Local AI chatbot",           year: "2026", tags: ["AI"],                  frame: "wide", cover: "../previews/videos/lyra.mp4" },
+];
+
+const grid = document.getElementById('grid');
+let activeFilter = 'all';
+const pageAsset = (src) => src.startsWith('../') || src.startsWith('/') ? src : `../${src}`;
+const frameClass = (p) => p.frame === 'wide' ? 'aspect-[1270/548]' : 'aspect-video';
+const normalizeProject = (p) => ({
+  ...p,
+  tags: p.archiveTags || p.tags || [],
+  cover: pageAsset(p.cover),
+});
+const mediaHtml = (p) => {
+  const contained = (p.frame === 'wide' || p.frame === 'screen');
+  const fitClass = contained ? 'object-contain' : 'object-cover';
+  const fitStyle = contained ? 'object-fit:contain;background:#000;' : 'object-fit:cover;';
+  return /\.(mp4|webm|mov)$/i.test(p.cover)
+    ? `<video src="${p.cover}" aria-label="${p.title} preview" class="block w-full h-full ${fitClass} transition-transform duration-700 group-hover:scale-[1.03]" style="${fitStyle}" autoplay muted loop playsinline preload="metadata" data-critical-media="true" ontimeupdate="if (this.currentTime >= 10) { this.currentTime = 0; const p = this.play(); if (p && p.catch) p.catch(function(){}); }"></video>`
+    : `<img src="${p.cover}" alt="${p.title}" class="block w-full h-full ${fitClass} transition-transform duration-700 group-hover:scale-[1.03]" style="${fitStyle}" data-critical-media="true" />`;
+};
+
+function render(filter) {
+  grid.innerHTML = '';
+  const list = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.tags.includes(filter));
+  list.forEach((p, i) => {
+    const tagsHtml = p.tags.map(t => `<span class="text-[10px] font-semibold uppercase tracking-[0.18em] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">${t}</span>`).join('');
+    grid.insertAdjacentHTML('beforeend', `
+      <a href="project.html?id=${p.id}" class="group fade-up" style="animation-delay: ${0.04 * i + 0.1}s">
+        <div class="overflow-hidden rounded-2xl bg-slate-100 ${frameClass(p)} border border-slate-200/60">
+          ${mediaHtml(p)}
+        </div>
+        <div class="mt-4">
+          <div class="flex flex-wrap items-center gap-1.5 mb-2">${tagsHtml}</div>
+          <h3 class="font-display text-[20px] md:text-[22px] font-medium text-[#0a1b33] leading-snug">${p.title}</h3>
+          <p class="text-[12px] text-slate-500 mt-0.5">${p.role} · ${p.year}</p>
+        </div>
+      </a>
+    `);
+  });
+  window.__portfolioReady = true;
+  window.dispatchEvent(new Event('portfolio:ready'));
+}
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const f = btn.dataset.filter;
+    activeFilter = f;
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.className = b.dataset.filter === f
+        ? 'filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-[#0a152d] text-white border-[#0a152d]'
+        : 'filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors';
+    });
+    render(f);
+  });
+});
+
+async function loadProjects() {
+  try {
+    const response = await fetch('../api/projects.php', { headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error('Project API unavailable');
+    const data = await response.json();
+    PROJECTS = data.projects.map(normalizeProject);
+  } catch (error) {
+    PROJECTS = PROJECTS.map(normalizeProject);
+  }
+  render(activeFilter);
+}
+
+loadProjects();
+</script>
+
+</body>
+</html>

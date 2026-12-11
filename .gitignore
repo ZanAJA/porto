@@ -1,0 +1,5 @@
+.vercel
+.codex-pdf-tools/
+chrome-profile*/
+edge-profile*/
+data/*.db

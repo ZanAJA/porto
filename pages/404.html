@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lost - Aldin Izyan Noor</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  }
+  html, body { background: #f9fafb; }
+  body { font-family: var(--font-sans); color: #0a1b33; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: var(--font-display); }
+
+  @keyframes drift {
+    0%   { transform: translate(0,0) rotate(0deg); }
+    50%  { transform: translate(8px,-12px) rotate(2deg); }
+    100% { transform: translate(0,0) rotate(0deg); }
+  }
+  .drift { animation: drift 6s ease-in-out infinite; }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); opacity: 0.5; }
+    50%      { transform: translateY(-14px); opacity: 1; }
+  }
+  .float { animation: float 4s ease-in-out infinite; }
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-20 text-center">
+  <div class="mb-8 drift">
+    <div class="relative w-24 h-24 rounded-2xl bg-white border border-slate-200/60 shadow-sm flex items-center justify-center">
+      <span class="text-[44px] font-display text-[#0a1b33]">✦</span>
+      <span class="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-amber-100 border border-amber-200 flex items-center justify-center text-amber-700 text-[14px] font-bold">?</span>
+    </div>
+  </div>
+
+  <div class="text-[11px] font-semibold uppercase tracking-[0.3em] text-slate-400 mb-5">Error · 404</div>
+
+  <h1 class="font-display text-[56px] md:text-[88px] lg:text-[112px] leading-[0.95] tracking-tight font-medium mb-6 max-w-3xl">
+    You found a page<br/>I forgot to design.
+  </h1>
+
+  <p class="text-[15px] md:text-[17px] leading-relaxed text-slate-500 max-w-md mb-10">
+    The URL is real, the page isn't — yet. Either I moved it, you mistyped it, or you're in the middle of a portfolio that's still being built. Probably the third.
+  </p>
+
+  <div class="flex flex-col sm:flex-row items-center gap-3">
+    <a href="/"
+       class="inline-flex items-center gap-2 bg-[#0a152d] text-white text-[14px] font-semibold rounded-full px-7 py-3.5 hover:scale-[1.02] transition-transform shadow-[0_8px_24px_rgba(10,21,45,0.25)]">
+      Back to home
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <a href="work-archive.html"
+       class="inline-flex items-center gap-2 bg-white text-[#0a1b33] text-[14px] font-semibold rounded-full px-7 py-3.5 border border-slate-200/70 shadow-sm hover:border-slate-300 transition-all">
+      Browse the archive
+    </a>
+  </div>
+
+  <div class="mt-20 flex items-center gap-3 text-[12px] text-slate-400">
+    <span class="float w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+    Studio is still open · the rest of the site works
+  </div>
+</main>
+
+<footer class="max-w-[1400px] mx-auto w-full px-6 py-8 flex items-center justify-between text-[12px] text-slate-500">
+  <span>© 2026 Aldin Izyan Noor</span>
+  <a href="/" class="hover:text-[#0a1b33] transition-colors">Home →</a>
+</footer>
+
+</body>
+</html>

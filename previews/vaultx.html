@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 560px; height: 440px; overflow: hidden; background: #0a0e1a; font-family: 'Courier New', monospace; color: rgba(255,255,255,0.8); }
+.layout { display: flex; height: 100%; }
+.sidebar {
+  width: 54px; background: #080b14;
+  border-right: 1px solid rgba(42,167,255,0.07);
+  display: flex; flex-direction: column; align-items: center;
+  padding: 14px 0; gap: 3px;
+}
+.sb-logo {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: rgba(42,167,255,0.12); border: 1px solid rgba(42,167,255,0.22);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; margin-bottom: 14px;
+}
+.nav-item {
+  width: 36px; height: 36px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; color: rgba(255,255,255,0.2); position: relative;
+}
+.nav-item.active { background: rgba(42,167,255,0.1); color: #2aa7ff; }
+.nav-dot { position: absolute; right: 5px; top: 5px; width: 5px; height: 5px; border-radius: 50%; background: #2aa7ff; }
+.nav-item.bot { margin-top: auto; }
+.main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.topbar {
+  padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.topbar-title { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: rgba(255,255,255,0.88); }
+.search {
+  flex: 1; max-width: 190px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 7px; padding: 5px 10px; font-size: 10px;
+  color: rgba(255,255,255,0.35); font-family: inherit;
+}
+.add-btn {
+  width: 27px; height: 27px; border-radius: 7px;
+  background: rgba(42,167,255,0.12); border: 1px solid rgba(42,167,255,0.22);
+  display: flex; align-items: center; justify-content: center;
+  color: #2aa7ff; font-size: 17px; line-height: 1;
+}
+.entry-list { flex: 1; overflow: hidden; }
+.entry {
+  display: flex; align-items: center; gap: 11px;
+  padding: 9px 16px; border-bottom: 1px solid rgba(255,255,255,0.03); cursor: pointer;
+}
+.entry.sel { background: rgba(42,167,255,0.05); border-left: 2px solid #2aa7ff; padding-left: 14px; }
+.fav {
+  width: 28px; height: 28px; border-radius: 7px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.06);
+  display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0;
+}
+.info { flex: 1; min-width: 0; }
+.ename { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.82); letter-spacing: 0.04em; }
+.euser { font-size: 9px; color: rgba(255,255,255,0.27); margin-top: 1px; }
+.str { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.str-segs { display: flex; gap: 2px; }
+.seg { width: 11px; height: 3px; border-radius: 1px; background: rgba(255,255,255,0.07); }
+.s5 .seg:nth-child(-n+5) { background: #2aa7ff; }
+.s4 .seg:nth-child(-n+4) { background: #2aa7ff; }
+.s3 .seg:nth-child(-n+3) { background: #ffaa00; }
+.str-lbl { font-size: 8px; letter-spacing: 0.1em; color: rgba(255,255,255,0.2); }
+.bottombar {
+  padding: 8px 16px; border-top: 1px solid rgba(255,255,255,0.04);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.bstat { text-align: center; }
+.bnum { font-size: 14px; font-weight: 700; color: #2aa7ff; }
+.blbl { font-size: 8px; color: rgba(255,255,255,0.2); letter-spacing: 0.1em; margin-top: 1px; }
+.health {
+  font-size: 8px; padding: 3px 9px; border-radius: 99px;
+  background: rgba(0,204,102,0.08); border: 1px solid rgba(0,204,102,0.18);
+  color: #00cc66; letter-spacing: 0.1em; font-weight: 700;
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <div class="sidebar">
+    <div class="sb-logo">🔐</div>
+    <div class="nav-item active">🗝<div class="nav-dot"></div></div>
+    <div class="nav-item">⚡</div>
+    <div class="nav-item">🛡</div>
+    <div class="nav-item">🔑</div>
+    <div class="nav-item">🔍</div>
+    <div class="nav-item bot">⚙</div>
+  </div>
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">VAULTX</div>
+      <div class="search">Search vault…</div>
+      <div class="add-btn">+</div>
+    </div>
+    <div class="entry-list">
+      <div class="entry sel">
+        <div class="fav">🌐</div>
+        <div class="info"><div class="ename">GitHub</div><div class="euser">izyan@proton.me</div></div>
+        <div class="str s5"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">STRONG</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">🔒</div>
+        <div class="info"><div class="ename">Infura RPC</div><div class="euser">api key ••••••••</div></div>
+        <div class="str s5"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">STRONG</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">☁</div>
+        <div class="info"><div class="ename">AWS Console</div><div class="euser">admin@izyan.dev</div></div>
+        <div class="str s4"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">GOOD</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">🎮</div>
+        <div class="info"><div class="ename">Steam</div><div class="euser">izyan_dev</div></div>
+        <div class="str s3"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">FAIR</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">🐦</div>
+        <div class="info"><div class="ename">Twitter / X</div><div class="euser">@izyan_dev</div></div>
+        <div class="str s4"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">GOOD</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">🔗</div>
+        <div class="info"><div class="ename">Alchemy</div><div class="euser">api key ••••••••</div></div>
+        <div class="str s5"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">STRONG</div></div>
+      </div>
+      <div class="entry">
+        <div class="fav">🟣</div>
+        <div class="info"><div class="ename">MetaMask</div><div class="euser">seed phrase ••••</div></div>
+        <div class="str s5"><div class="str-segs"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><div class="str-lbl">STRONG</div></div>
+      </div>
+    </div>
+    <div class="bottombar">
+      <div class="bstat"><div class="bnum">24</div><div class="blbl">ENTRIES</div></div>
+      <div class="bstat"><div class="bnum">2</div><div class="blbl">WEAK</div></div>
+      <div class="bstat"><div class="bnum">0</div><div class="blbl">BREACHED</div></div>
+      <div class="health">● VAULT HEALTHY</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

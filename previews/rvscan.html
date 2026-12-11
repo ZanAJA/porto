@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 560px; height: 440px; overflow: hidden; background: #0a0505; font-family: 'Courier New', monospace; color: rgba(255,255,255,0.8); }
+body {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255,48,56,0.06) 0%, transparent 50%),
+    linear-gradient(rgba(255,255,255,0.012) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.012) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+}
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 20px; border-bottom: 1px solid rgba(255,48,56,0.09);
+}
+.brand { display: flex; align-items: center; gap: 9px; }
+.brand-name { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: rgba(255,255,255,0.88); }
+.brand-sub { font-size: 8px; color: rgba(255,48,56,0.45); letter-spacing: 0.2em; margin-top: 1px; }
+.status-pill {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 9px; letter-spacing: 0.14em; padding: 4px 10px;
+  border-radius: 999px; background: rgba(0,204,102,0.07);
+  border: 1px solid rgba(0,204,102,0.18); color: #00cc66; font-weight: 700;
+}
+.sdot { width: 6px; height: 6px; border-radius: 50%; background: #00cc66; }
+.scan-area { padding: 12px 20px 10px; }
+.dir-row { display: flex; gap: 8px; align-items: center; }
+.dir-input {
+  flex: 1; background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,48,56,0.1); border-radius: 7px;
+  padding: 7px 12px; font-size: 10px; color: rgba(255,255,255,0.45); font-family: inherit;
+}
+.scan-btn {
+  padding: 7px 16px; border-radius: 7px;
+  background: rgba(255,48,56,0.12); border: 1px solid rgba(255,48,56,0.28);
+  color: #ff3038; font-size: 9px; font-family: inherit; letter-spacing: 0.14em; font-weight: 700;
+}
+.progress-row { margin-top: 9px; display: flex; align-items: center; gap: 10px; }
+.prog-wrap { flex: 1; height: 4px; background: rgba(255,255,255,0.05); border-radius: 2px; overflow: hidden; }
+.prog-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, #ff3038, #ff7a7e); width: 78%; }
+.prog-text { font-size: 9px; color: #ff3038; letter-spacing: 0.1em; font-weight: 700; white-space: nowrap; }
+.tbl-head {
+  display: flex; padding: 6px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 8px; letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.18); font-weight: 700;
+  background: rgba(255,255,255,0.01);
+}
+.col-f { flex: 1; }
+.col-s { width: 72px; text-align: right; }
+.col-st { width: 82px; text-align: right; }
+.row {
+  display: flex; align-items: center; padding: 7px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.03); font-size: 9px;
+}
+.row .col-f { color: rgba(255,255,255,0.5); display: flex; align-items: center; gap: 6px; }
+.row .col-s { color: rgba(255,255,255,0.22); text-align: right; }
+.row .col-st { text-align: right; }
+.badge { font-size: 8px; letter-spacing: 0.1em; padding: 2px 7px; border-radius: 99px; font-weight: 700; }
+.b-clean  { background: rgba(0,204,102,0.07);  border: 1px solid rgba(0,204,102,0.18);  color: #00cc66; }
+.b-threat { background: rgba(255,48,56,0.1);   border: 1px solid rgba(255,48,56,0.22);  color: #ff3038; }
+.b-warn   { background: rgba(255,170,0,0.09);  border: 1px solid rgba(255,170,0,0.22);  color: #ffaa00; }
+.b-skip   { background: rgba(255,255,255,0.03);border: 1px solid rgba(255,255,255,0.07);color: rgba(255,255,255,0.18); }
+.bottombar {
+  padding: 9px 20px; border-top: 1px solid rgba(255,48,56,0.07);
+  display: flex; align-items: center; justify-content: space-between; margin-top: auto;
+}
+.bstat { display: flex; align-items: center; gap: 5px; font-size: 9px; }
+.bnum { font-weight: 700; color: rgba(255,255,255,0.7); }
+.blbl { color: rgba(255,255,255,0.22); letter-spacing: 0.1em; }
+.qbtn {
+  padding: 5px 13px; border-radius: 6px;
+  background: rgba(255,48,56,0.1); border: 1px solid rgba(255,48,56,0.22);
+  color: #ff3038; font-size: 8px; font-family: inherit; letter-spacing: 0.14em; font-weight: 700;
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">
+    <span style="font-size:20px">🛡</span>
+    <div><div class="brand-name">RV SCAN</div><div class="brand-sub">RUST-POWERED AV ENGINE</div></div>
+  </div>
+  <div class="status-pill"><div class="sdot"></div>IDLE · READY</div>
+</div>
+<div class="scan-area">
+  <div class="dir-row">
+    <div class="dir-input">C:\Users\izyan\Downloads</div>
+    <div class="scan-btn">▶ SCAN</div>
+  </div>
+  <div class="progress-row">
+    <div class="prog-wrap"><div class="prog-fill"></div></div>
+    <div class="prog-text">78% · 1,247 files</div>
+  </div>
+</div>
+<div class="tbl-head">
+  <div class="col-f">FILE</div>
+  <div class="col-s">SIZE</div>
+  <div class="col-st">STATUS</div>
+</div>
+<div class="row"><div class="col-f"><span>📄</span>setup_cracked.exe</div><div class="col-s">2.4 MB</div><div class="col-st"><span class="badge b-threat">THREAT</span></div></div>
+<div class="row"><div class="col-f"><span>📦</span>node_modules.zip</div><div class="col-s">48 MB</div><div class="col-st"><span class="badge b-clean">CLEAN</span></div></div>
+<div class="row"><div class="col-f"><span>📄</span>keygen.bat</div><div class="col-s">14 KB</div><div class="col-st"><span class="badge b-warn">SUSPECT</span></div></div>
+<div class="row"><div class="col-f"><span>🗜</span>project_backup.tar.gz</div><div class="col-s">120 MB</div><div class="col-st"><span class="badge b-clean">CLEAN</span></div></div>
+<div class="row"><div class="col-f"><span>📄</span>driver_update.exe</div><div class="col-s">8.2 MB</div><div class="col-st"><span class="badge b-clean">CLEAN</span></div></div>
+<div class="row"><div class="col-f"><span>📄</span><span style="color:rgba(255,255,255,0.18)">scanning…</span></div><div class="col-s">—</div><div class="col-st"><span class="badge b-skip">···</span></div></div>
+<div class="bottombar">
+  <div class="bstat"><div class="bnum">1</div><div class="blbl">THREATS</div></div>
+  <div class="bstat"><div class="bnum">1</div><div class="blbl">SUSPECTS</div></div>
+  <div class="bstat"><div class="bnum">1,245</div><div class="blbl">CLEAN</div></div>
+  <div class="qbtn">QUARANTINE (1)</div>
+</div>
+</body>
+</html>

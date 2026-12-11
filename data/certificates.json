@@ -1,0 +1,70 @@
+{
+  "certificates": [
+    {
+      "title": "Web Application Pentesting",
+      "issuer": "TryHackMe",
+      "date": "21 May 2026",
+      "area": "Web AppSec",
+      "summary": "Hands-on web application testing path focused on finding, validating, and explaining real security issues.",
+      "credentialId": "THM-AWMAF3PTMS",
+      "pdf": "certificates/THM-AWMAF3PTMS.pdf",
+      "preview": "certificates/previews/web-application-pentesting.png",
+      "previewRatio": "1560 / 1105"
+    },
+    {
+      "title": "Jr Penetration Tester",
+      "issuer": "TryHackMe",
+      "date": "14 Nov 2025",
+      "area": "Pentesting",
+      "summary": "Practical penetration testing workflow covering enumeration, exploitation, privilege escalation, and reporting.",
+      "credentialId": "THM-KVFLDN3LGW",
+      "pdf": "certificates/THM-Jr Penetration Tester.pdf",
+      "preview": "certificates/previews/jr-penetration-tester.png",
+      "previewRatio": "1560 / 1105"
+    },
+    {
+      "title": "Cyber Security 101",
+      "issuer": "TryHackMe",
+      "date": "14 Aug 2025",
+      "area": "Cybersecurity",
+      "summary": "Core cybersecurity training across defensive concepts, common attack paths, and hands-on security fundamentals.",
+      "credentialId": "THM-QFB0XXRQCM",
+      "pdf": "certificates/THM-Cysec101.pdf",
+      "preview": "certificates/previews/cyber-security-101.png",
+      "previewRatio": "1560 / 1105"
+    },
+    {
+      "title": "Web Fundamentals",
+      "issuer": "TryHackMe",
+      "date": "29 Aug 2025",
+      "area": "Web Basics",
+      "summary": "Foundation work in HTTP, web technologies, and browser-server behavior that supports web security testing.",
+      "credentialId": "THM-JYTSCXPRDB",
+      "pdf": "certificates/THM-Web Fundamentals.pdf",
+      "preview": "certificates/previews/web-fundamentals.png",
+      "previewRatio": "1560 / 1105"
+    },
+    {
+      "title": "Pre Security",
+      "issuer": "TryHackMe",
+      "date": "22 Feb 2025",
+      "area": "Security Basics",
+      "summary": "Introductory security path covering networking, Linux, web basics, and the baseline concepts behind security work.",
+      "credentialId": "THM-AAHAG5M5VZ",
+      "pdf": "certificates/THM Pre Security Certificate.pdf",
+      "preview": "certificates/previews/pre-security.png",
+      "previewRatio": "1560 / 1105"
+    },
+    {
+      "title": "COSMOS 2024 Capture The Flag",
+      "issuer": "COSMOS 2024",
+      "date": "2024",
+      "area": "CTF Award",
+      "summary": "Second place award for Capture The Flag competition performance.",
+      "credentialId": "",
+      "pdf": "certificates/SERTIFIKAT COSMOS 2024 - Aldin Izyan Noor.pdf",
+      "preview": "certificates/previews/cosmos-2024-ctf.png",
+      "previewRatio": "2021 / 1430"
+    }
+  ]
+}

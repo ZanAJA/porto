@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aldin Izyan Noor — Dev Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="description" content="Aldin Izyan Noor - security researcher, bug bounty hunter, and CTF player. Building offensive and defensive security tools." />
+<meta property="og:title" content="Aldin Izyan Noor — Software Engineer" />
+<meta property="og:description" content="Building security tools, desktop apps, and blockchain protocols. Selected projects and contact." />
+<meta property="og:image" content="og-image.svg" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Aldin Izyan Noor — Software Engineer" />
+<meta name="twitter:description" content="Building security tools, desktop apps, and on-chain protocols." />
+<meta name="twitter:image" content="og-image.svg" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  }
+  html, body { background: #f9fafb; overflow-x: hidden; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: var(--font-display); }
+  .font-sans { font-family: var(--font-sans); }
+  .font-script { font-family: 'Caveat', cursive; }
+
+  /* languages marquee now JS-driven — CSS animation removed */
+  .marquee-mask {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent 100%);
+  }
+
+  /* Studio body */
+  .font-mondwest { font-family: 'Instrument Serif', 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+  .font-mono-mini { font-family: ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0.02em; }
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; opacity: 0; }
+
+  /* project-marquee now JS-driven — CSS animation removed */
+
+  /* Recent project media */
+  .kenburns { overflow: hidden; }
+
+  /* Cross-document view transition opt-in */
+  @view-transition { navigation: auto; }
+
+  /* Loading splash */
+  .splash {
+    position: fixed; inset: 0; z-index: 100;
+    background: #f9fafb;
+    display: flex; align-items: center; justify-content: center;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+  }
+  .splash.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+  .splash-mark {
+    width: 56px; height: 56px; border-radius: 14px;
+    border: 1px solid rgba(15,23,42,0.08);
+    background: #fff;
+    box-shadow: 0 12px 30px -10px rgba(10,21,45,0.18);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: 'Outfit', sans-serif; font-size: 26px; color: #0a1b33;
+    animation: splash-pulse 1.6s ease-in-out infinite;
+  }
+  @keyframes splash-pulse {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.04); }
+  }
+  .splash-name { font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 500; color: #0a1b33; margin-top: 20px; letter-spacing: -0.01em; }
+  .splash-sub  { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.25em; color: #94a3b8; margin-top: 6px; }
+
+  .partner-trail {
+    position: absolute; pointer-events: none; width: 140px; height: 100px;
+    background-size: cover; background-position: center; border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    animation: trail-fade 1000ms ease-out forwards;
+  }
+  @keyframes trail-fade {
+    0%   { opacity: 0.95; transform: translate(-50%, -50%) scale(1) rotate(var(--r, 0deg)); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(0.6) rotate(var(--r, 0deg)); }
+  }
+
+  /* Status pills tweak (Journal) */
+  html.dark .bg-emerald-50 { background-color: rgba(16,185,129,0.12) !important; }
+  html.dark .text-emerald-700 { color: #6ee7b7 !important; }
+  html.dark .border-emerald-100 { border-color: rgba(16,185,129,0.25) !important; }
+  html.dark .bg-amber-50 { background-color: rgba(245,158,11,0.12) !important; }
+  html.dark .text-amber-700 { color: #fcd34d !important; }
+  html.dark .border-amber-100 { border-color: rgba(245,158,11,0.25) !important; }
+  html.dark .text-slate-600.bg-slate-100,
+  html.dark .bg-slate-100.text-slate-600,
+  html.dark .border-slate-200 { /* covered above */ }
+
+  /* Journal arrow chip */
+  html.dark .group:hover .group-hover\:bg-\[\#0a1b33\] { background-color: #f1f5f9 !important; }
+  html.dark .group:hover .group-hover\:text-white { color: #0a0a0c !important; }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/motion@11.11.17/dist/motion.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script type="text/babel" data-presets="env,react" src="studio-body.jsx"></script>
+</head>
+<body class="min-h-screen">
+<script src="assets/page-loader.js"></script>
+<div id="root"></div>
+
+<script type="text/babel" data-presets="env,react">
+const { useEffect, useRef, useState } = React;
+// Try both global namespaces motion exposes
+const MotionLib = window.Motion || window.motion || {};
+const m = MotionLib.m || MotionLib.motion || {};
+// If motion's React adapter isn't present, fall back to plain elements
+const stripMotionProps = (props) => {
+  const { whileHover, whileTap, initial, animate, transition, exit, variants, ...rest } = props || {};
+  return rest;
+};
+const MotionDiv = m.div || ((props) => <div {...stripMotionProps(props)} />);
+const MotionH1  = m.h1  || ((props) => <h1  {...stripMotionProps(props)} />);
+const MotionP   = m.p   || ((props) => <p   {...stripMotionProps(props)} />);
+const MotionBtn = m.button || ((props) => <button {...stripMotionProps(props)} />);
+const MotionNav = m.nav || ((props) => <nav {...stripMotionProps(props)} />);
+const CONTACT_EMAIL = 'izyannoor123@gmail.com';
+const LINKEDIN_URL = 'https://www.linkedin.com/in/aldin-izyan-noor-a52b79318/';
+const contactMailto = (form = {}) => {
+  const subject = encodeURIComponent(`Portfolio contact${form.name ? ` from ${form.name}` : ''}`);
+  const body = encodeURIComponent(
+    `Name: ${form.name || ''}\nEmail: ${form.email || ''}\n\n${form.message || ''}`
+  );
+  return `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+};
+
+// Lucide ChevronRight as inline SVG (avoid runtime icon lib dep failing silently)
+const ChevronRight = ({ className = "", size = 14 }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none"
+       stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="m9 18 6-6-6-6"/>
+  </svg>
+);
+
+const LOGOS = [
+  { name: "Java",       label: "Java",   src: "https://svgl.app/library/java.svg",       gradient: "from-orange-400/70 via-red-400/60 to-amber-300/60" },
+  { name: "Python",     label: "Python", src: "https://svgl.app/library/python.svg",     gradient: "from-blue-400/70 via-sky-300/60 to-yellow-300/60" },
+  { name: "HTML5",      label: "HTML5",  src: "logos/html5.png", blend: true,                       gradient: "from-orange-500/70 via-orange-400/60 to-red-400/60" },
+  { name: "CSS3",       label: "CSS3",   src: "logos/css3.png",  blend: true,                       gradient: "from-blue-500/70 via-sky-400/60 to-cyan-300/60" },
+  { name: "JavaScript", label: "JS",     src: "https://svgl.app/library/javascript.svg", gradient: "from-yellow-300/70 via-amber-300/60 to-yellow-200/60" },
+  { name: "TypeScript", label: "TS",     src: "https://svgl.app/library/typescript.svg", gradient: "from-blue-500/70 via-sky-400/60 to-indigo-300/60" },
+  { name: "Rust",       label: "Rust",   src: "https://svgl.app/library/rust.svg",       gradient: "from-orange-500/70 via-amber-400/60 to-stone-300/60" },
+  { name: "Ubuntu",     label: "Ubuntu", src: "https://svgl.app/library/ubuntu.svg",     gradient: "from-orange-500/70 via-rose-400/60 to-purple-400/60" },
+  { name: "Solidity",   label: "Solidity", src: "https://svgl.app/library/solidity.svg", gradient: "from-slate-400/70 via-zinc-300/60 to-stone-200/60" },
+];
+
+function LogoCard({ logo }) {
+  return (
+    <div className="logo-card group relative h-20 w-32 sm:h-24 sm:w-40 shrink-0 flex items-center justify-center rounded-2xl bg-white border border-slate-200/60 shadow-sm hover:border-slate-300 transition-all overflow-hidden">
+      <div className={`absolute inset-0 bg-gradient-to-br ${logo.gradient} scale-150 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-500`}></div>
+      {logo.src ? (
+        <img
+          src={logo.src}
+          alt={logo.name}
+          className={
+            "relative z-10 max-h-8 sm:max-h-9 max-w-[55%] object-contain transition duration-300 " +
+            (logo.blend ? "mix-blend-multiply" : "group-hover:brightness-0 group-hover:invert")
+          }
+        />
+      ) : (
+        <span className="font-display relative z-10 text-[15px] sm:text-[18px] font-semibold tracking-tight text-[#0a1b33] transition-colors duration-300 group-hover:text-white">
+          {logo.label}
+        </span>
+      )}
+    </div>
+  );
+}
+
+function Marquee() {
+  const items = [...LOGOS, ...LOGOS];
+  const trackRef = React.useRef(null);
+  const posRef = React.useRef(0);
+  const baseSpeed = 0.9;
+  const speedRef = React.useRef(baseSpeed);
+  const pausedRef = React.useRef(false);
+  const rafRef = React.useRef(null);
+  const halfWidthRef = React.useRef(0);
+  const scrollDecayRef = React.useRef(null);
+
+  React.useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const section = track.closest("section") || track.parentElement;
+
+    const measureHalf = () => { halfWidthRef.current = track.scrollWidth / 2; };
+    measureHalf();
+    window.addEventListener("resize", measureHalf);
+
+    const tick = () => {
+      if (!pausedRef.current) {
+        const half = halfWidthRef.current || track.scrollWidth / 2;
+        posRef.current += speedRef.current;
+        if (speedRef.current >= 0 && posRef.current >= half) posRef.current -= half;
+        if (speedRef.current < 0 && posRef.current <= 0) posRef.current += half;
+        track.style.transform = `translateX(-${posRef.current}px)`;
+      }
+      rafRef.current = requestAnimationFrame(tick);
+    };
+    rafRef.current = requestAnimationFrame(tick);
+
+    const onWheel = (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      speedRef.current = baseSpeed + e.deltaX * 0.18;
+      clearTimeout(scrollDecayRef.current);
+      scrollDecayRef.current = setTimeout(() => { speedRef.current = baseSpeed; }, 600);
+    };
+    section.addEventListener("wheel", onWheel, { passive: true });
+
+    // Touch
+    let touchStartX = 0, touchStartY = 0, swipeSteering = false;
+    const onTouchStart = (e) => { touchStartX = e.touches[0].clientX; touchStartY = e.touches[0].clientY; swipeSteering = false; pausedRef.current = true; };
+    const onTouchMove = (e) => {
+      const dx = e.touches[0].clientX - touchStartX;
+      const dy = e.touches[0].clientY - touchStartY;
+      if (!swipeSteering && Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 6) swipeSteering = true;
+      if (swipeSteering) { speedRef.current = baseSpeed - dx * 0.08; pausedRef.current = false; }
+    };
+    const onTouchEnd = () => { pausedRef.current = false; swipeSteering = false; speedRef.current = baseSpeed; };
+    track.addEventListener("touchstart",  onTouchStart,  { passive: true });
+    track.addEventListener("touchmove",   onTouchMove,   { passive: true });
+    track.addEventListener("touchend",    onTouchEnd,    { passive: true });
+    track.addEventListener("touchcancel", onTouchEnd,    { passive: true });
+
+    // Mouse hold
+    const onMouseDown = () => { pausedRef.current = true; };
+    const onMouseUp   = () => { pausedRef.current = false; };
+    track.addEventListener("mousedown", onMouseDown);
+    window.addEventListener("mouseup",  onMouseUp);
+
+    return () => {
+      cancelAnimationFrame(rafRef.current);
+      clearTimeout(scrollDecayRef.current);
+      window.removeEventListener("resize", measureHalf);
+      window.removeEventListener("mouseup", onMouseUp);
+      section.removeEventListener("wheel", onWheel);
+      track.removeEventListener("touchstart",  onTouchStart);
+      track.removeEventListener("touchmove",   onTouchMove);
+      track.removeEventListener("touchend",    onTouchEnd);
+      track.removeEventListener("touchcancel", onTouchEnd);
+    };
+  }, []);
+
+  return (
+    <div className="marquee-mask mt-10 w-full overflow-hidden" style={{ cursor: "grab" }}>
+      <div ref={trackRef} className="flex gap-6 py-2 will-change-transform" style={{ width: "max-content" }}>
+        {items.map((logo, i) => (
+          <LogoCard key={`${logo.name}-${i}`} logo={logo} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function LoadingSplash() {
+  const [hidden, setHidden] = useState(false);
+  useEffect(() => {
+    const t1 = setTimeout(() => setHidden(true), 1100);
+    return () => clearTimeout(t1);
+  }, []);
+  return (
+    <div className={`splash ${hidden ? 'hidden' : ''}`} aria-hidden={hidden}>
+      <div className="text-center">
+        <div className="splash-mark">✦</div>
+        <div className="splash-name">Aldin Izyan Noor</div>
+        <div className="splash-sub">Security researcher · Bug bounty · CTF</div>
+      </div>
+    </div>
+  );
+}
+
+function useMarqueeScrub() {
+  // Disabled per user request
+  useEffect(() => {}, []);
+}
+
+function ScrollProgress() {
+  const [progress, setProgress] = useState(0);
+  useEffect(() => {
+    const update = () => {
+      const doc = document.documentElement;
+      const top = doc.scrollTop || document.body.scrollTop;
+      const max = (doc.scrollHeight - doc.clientHeight) || 1;
+      setProgress(Math.max(0, Math.min(1, top / max)));
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+    };
+  }, []);
+  return (
+    <div className="fixed top-0 left-0 right-0 h-[2px] z-50 pointer-events-none">
+      <div className="h-full bg-[#0a1b33] origin-left"
+           style={{ transform: `scaleX(${progress})` }}></div>
+    </div>
+  );
+}
+
+function StudioBodySlot() {
+  const [Comp, setComp] = useState(() => window.StudioBody || null);
+  useEffect(() => {
+    if (Comp) return;
+    let id = setInterval(() => {
+      if (window.StudioBody) {
+        setComp(() => window.StudioBody);
+        clearInterval(id);
+      }
+    }, 50);
+    return () => clearInterval(id);
+  }, [Comp]);
+  return Comp ? <Comp /> : null;
+}
+
+function ContactSection() {
+  const [form, setForm] = useState({ name: '', email: '', message: '' });
+  const [status, setStatus] = useState(null); // null | 'sending' | 'ok' | 'error'
+
+  const set = (k) => (e) => setForm(f => ({ ...f, [k]: e.target.value }));
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    window.location.href = contactMailto(form);
+    setStatus('ok');
+    setForm({ name: '', email: '', message: '' });
+  };
+
+  const inputCls = "w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-[14px] text-[#0a1b33] placeholder-slate-400 outline-none focus:border-[#0a1b33] transition-colors";
+  const labelCls = "block text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400 mb-2";
+
+  return (
+    <section id="contact-form" className="max-w-[1400px] mx-auto px-3 sm:px-6 py-14 md:py-24 scroll-mt-24">
+      <div className="max-w-2xl mx-auto">
+        <div className="mb-10">
+          <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.24em] sm:tracking-[0.3em]">Contact</span>
+          <h2 className="font-display text-[34px] md:text-[52px] leading-[1.05] tracking-tight font-medium text-[#0a1b33] mt-4">
+            Get in touch.
+          </h2>
+          <p className="text-[15px] text-slate-500 mt-3">Collaborations, questions, or build notes go to {CONTACT_EMAIL}.</p>
+        </div>
+
+        {status === 'ok' ? (
+          <div className="bg-emerald-50 border border-emerald-200 rounded-2xl px-8 py-10 text-center">
+            <div className="text-[40px] mb-3">✓</div>
+            <p className="font-display text-[22px] text-emerald-800 font-medium">Email draft opened.</p>
+            <p className="text-[14px] text-emerald-600 mt-1">Send it from your mail app and I&apos;ll get back to you.</p>
+            <button onClick={() => setStatus(null)} className="mt-6 text-[13px] font-semibold text-emerald-700 hover:underline">Send another</button>
+          </div>
+        ) : (
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label className={labelCls}>Name</label>
+                <input type="text" required value={form.name} onChange={set('name')} placeholder="Your name" className={inputCls} />
+              </div>
+              <div>
+                <label className={labelCls}>Email</label>
+                <input type="email" required value={form.email} onChange={set('email')} placeholder="your@email.com" className={inputCls} />
+              </div>
+            </div>
+            <div>
+              <label className={labelCls}>Message</label>
+              <textarea required rows={5} value={form.message} onChange={set('message')} placeholder="What's on your mind?"
+                        className={inputCls + " resize-none"} />
+            </div>
+            {status === 'error' && <p className="text-[13px] text-red-500">Something went wrong — try again.</p>}
+            <button type="submit" disabled={status === 'sending'}
+                    className="w-full sm:w-auto bg-[#0a152d] text-white text-[13px] font-semibold rounded-full px-8 py-3 hover:bg-[#162848] disabled:opacity-50 transition-all">
+              {status === 'sending' ? 'Sending…' : 'Send message'}
+            </button>
+          </form>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  const SocialIcon = ({ children, label, href = "#", external = false }) => (
+    <a href={href} aria-label={label} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined} className="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/10 flex items-center justify-center text-white/80 hover:text-white transition-colors">
+      {children}
+    </a>
+  );
+  const iconCls = "w-[15px] h-[15px]";
+
+  return (
+    <div id="contact" data-footer className="relative max-w-[1400px] mx-auto mt-20 md:mt-28 mb-10 md:mb-12 px-3 sm:px-4 scroll-mt-24">
+      {/* Floating tilted tile + caption */}
+      {/* removed per spec */}
+
+      <div className="relative z-10 flex flex-col md:flex-row gap-6">
+        {/* Dark brand card */}
+        <div className="brand-card relative w-full md:w-[360px] rounded-[28px] md:rounded-[32px] p-6 md:p-7 flex flex-col justify-between overflow-hidden text-white shadow-[0_30px_80px_-30px_rgba(10,21,45,0.5)]"
+             style={{
+                background: 'radial-gradient(120% 80% at 30% 100%, #2a5cff 0%, #122a6e 40%, #0a152d 75%, #04081a 100%)',
+                minHeight: '300px',
+              }}>
+          {/* subtle accent glow */}
+          <div className="brand-glow absolute -bottom-20 -left-10 w-[260px] h-[260px] rounded-full blur-3xl opacity-60"
+               style={{ background: 'radial-gradient(circle, #5b8cff 0%, transparent 70%)' }}></div>
+
+          <div className="relative flex items-center gap-2">
+            <div className="w-9 h-9 shrink-0 rounded-[10px] bg-white/10 backdrop-blur grid place-items-center border border-white/15 text-[15px]">
+              ✦
+            </div>
+            <span className="font-display text-[18px] font-semibold tracking-tight whitespace-nowrap">Aldin Izyan Noor</span>
+          </div>
+
+          <div className="relative">
+            <p className="font-display text-[19px] leading-snug font-medium text-white/90">
+              Security tools, recon dashboards,<br />and Web3 bounty systems.
+            </p>
+            <div className="mt-5 flex items-end justify-between gap-3">
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/60 whitespace-nowrap">Contact</span>
+              <div className="flex gap-1.5">
+                <SocialIcon label="LinkedIn" href={LINKEDIN_URL} external>
+                  <svg viewBox="0 0 24 24" fill="currentColor" className={iconCls}><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h3.96V21H3V9.75zM9.5 9.75h3.8v1.55h.05c.53-.95 1.83-1.95 3.77-1.95 4.04 0 4.78 2.55 4.78 5.86V21h-3.95v-5.04c0-1.2-.02-2.74-1.78-2.74-1.78 0-2.05 1.3-2.05 2.65V21H9.5V9.75z"/></svg>
+                </SocialIcon>
+                <SocialIcon label="Email" href={contactMailto()}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={iconCls}><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </SocialIcon>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Light info card */}
+        <div className="relative flex-1 rounded-[28px] md:rounded-[32px] bg-slate-100/70 backdrop-blur-sm border border-slate-200/60 p-6 md:p-10 overflow-hidden">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-10">
+            <div>
+              <h4 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Explore</h4>
+              <ul className="space-y-2 text-[14px] font-semibold text-[#0a1b33]">
+                <li><a href="#work" className="hover:text-slate-500 transition-colors">Selected work</a></li>
+                <li><a href="#certificates" className="hover:text-slate-500 transition-colors">Certificates</a></li>
+                <li><a href="#journal" className="hover:text-slate-500 transition-colors">Journal</a></li>
+                <li><a href="#contact-form" className="hover:text-slate-500 transition-colors">Contact form</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Builds</h4>
+              <ul className="space-y-2 text-[14px] font-semibold text-[#0a1b33]">
+                <li><a href="pages/project.html?id=defend-discover" className="hover:text-slate-500 transition-colors">Defend and Discover</a></li>
+                <li><a href="pages/project.html?id=cartridge" className="hover:text-slate-500 transition-colors">Cartridge</a></li>
+                <li><a href="pages/project.html?id=omnisect" className="hover:text-slate-500 transition-colors">Omnisect</a></li>
+                <li><a href="pages/project.html?id=taskrypt" className="hover:text-slate-500 transition-colors">Taskrypt</a></li>
+                <li><a href="pages/work-archive.html" className="hover:text-slate-500 transition-colors">All projects</a></li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Contact + © */}
+          <div className="mt-10 pt-6 border-t border-slate-200/70 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+            <p className="text-[12px] text-slate-500 whitespace-nowrap shrink-0">
+              © 2026 Aldin Izyan Noor.
+            </p>
+            <div className="lg:max-w-[340px] w-full">
+              <p className="text-[13px] text-slate-500">Project notes and build questions.</p>
+              <p className="text-[15px] font-semibold text-[#0a1b33] mb-3">Security tools, CTF notes, and shipped experiments.</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <a href="#journal" className="inline-flex items-center rounded-full px-4 py-2 bg-white border border-slate-200/80 text-[12px] font-semibold text-[#0a1b33] shadow-sm hover:border-slate-300 transition-colors">Read notes</a>
+                <a href="#contact-form" className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 bg-[#0a152d] text-white text-[12px] font-semibold shadow-sm hover:bg-[#162848] transition-colors">
+                  Get in touch
+                  <ChevronRight size={13} />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Hero() {
+  useMarqueeScrub();
+  const fadeUp = (delay = 0) => ({
+    initial: { opacity: 0, y: 16 },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] },
+  });
+
+  return (
+    <div className="w-full px-3 sm:px-6 md:px-8 py-6 sm:py-8 md:py-16">
+      <ScrollProgress />
+      {/* Hero container */}
+      <div id="home" className="relative w-full max-w-[1400px] mx-auto rounded-[28px] sm:rounded-[34px] md:rounded-[48px] bg-white border border-slate-200/50 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.03)] overflow-hidden h-[560px] sm:h-[600px] md:h-[600px] flex flex-col">
+        {/* Video background */}
+        <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden select-none">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="w-full h-full object-cover scale-110 md:scale-105 transition-transform duration-1000"
+            data-critical-media="true"
+          >
+            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260505_101331_74f9b798-3f00-4e86-8a01-377aa16ffeaa.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-br from-white/92 via-white/78 to-white/42 md:from-white/70 md:via-white/42 md:to-transparent"></div>
+
+        {/* Content */}
+        <MotionDiv
+          {...fadeUp(0.05)}
+          className="relative z-20 flex-1 px-6 sm:px-8 md:px-16 pt-9 sm:pt-10 md:pt-16 flex flex-col items-start"
+        >
+          <MotionDiv {...fadeUp(0.1)} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/78 backdrop-blur-md border border-slate-200/60 mb-6 md:mb-7 max-w-full">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse relative -top-px"></span>
+            <span className="text-[10px] sm:text-[11px] font-semibold tracking-wide uppercase text-slate-600 whitespace-nowrap">Open to opportunities · 2026</span>
+          </MotionDiv>
+
+          <MotionH1
+            {...fadeUp(0.15)}
+            className="font-display text-[32px] min-[390px]:text-[35px] sm:text-[42px] md:text-[56px] font-medium tracking-tight leading-[1.05] md:leading-[1.02]"
+            style={{ color: '#0a1b33' }}
+          >
+            Security tools, desktop apps,<br />and on-chain protocols
+          </MotionH1>
+
+          <MotionP
+            {...fadeUp(0.25)}
+            className="mt-4 md:mt-6 max-w-[520px] font-sans text-[12.5px] sm:text-[14px] md:text-[15px] leading-[1.65] md:leading-relaxed"
+            style={{ color: '#64748b' }}
+          >
+            <span className="sm:hidden">I’m Aldin Izyan Noor, CTF player, bug bounty hunter, and security tool builder. I find vulnerabilities, compete in CTFs, and ship the tools I wish existed.</span>
+            <span className="hidden sm:inline">I’m Aldin Izyan Noor, a security researcher focused on bug bounty hunting, CTF competitions, and building offensive and defensive tools. I find and report real vulnerabilities, place in CTF events, and write the tools that support that work in Python, Rust, JavaScript, and Solidity.</span>
+          </MotionP>
+
+          <MotionDiv {...fadeUp(0.35)} className="mt-8 hidden md:flex items-center gap-3">
+            <MotionBtn
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              className="bg-[#0a152d] text-white text-[13px] font-semibold rounded-full pl-5 pr-2 py-2 inline-flex items-center gap-2 shadow-[0_8px_24px_rgba(10,21,45,0.25)] transition-transform hover:scale-[1.03] active:scale-[0.97]"
+              onClick={() => { window.location.href = contactMailto(); }}
+            >
+              Contact Me
+              <span className="w-7 h-7 rounded-full bg-white/15 inline-flex items-center justify-center">
+                <ChevronRight size={14} className="text-white" />
+              </span>
+            </MotionBtn>
+            <a href="#work" className="text-[13px] font-semibold text-slate-600 hover:text-[#0a1b33] px-3 py-2 transition-colors">
+              View selected work
+            </a>
+          </MotionDiv>
+        </MotionDiv>
+
+        {/* Bottom Navbar */}
+        <div className="absolute bottom-5 sm:bottom-8 md:bottom-10 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-28px)] sm:w-[calc(100%-48px)] md:w-auto">
+          <MotionNav
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            className="flex items-center justify-between md:justify-start gap-0.5 md:gap-1 bg-white/94 backdrop-blur-2xl px-1.5 py-1.5 rounded-full shadow-[0_12px_40px_rgba(0,0,0,0.08)] border border-slate-200/40"
+          >
+            <div className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-white border border-slate-100 shadow-sm flex items-center justify-center text-[#0a1b33] text-[13px] md:text-[14px] shrink-0">
+              ✦
+            </div>
+            <button className="text-[11px] md:text-[12px] font-semibold text-slate-500 hover:text-[#0a1b33] px-2 md:px-3 py-2 transition-colors" onClick={() => document.getElementById('work')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>Work</button>
+            <button className="text-[11px] md:text-[12px] font-semibold text-slate-500 hover:text-[#0a1b33] px-2 md:px-3 py-2 transition-colors" onClick={() => document.getElementById('journal')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>Journal</button>
+            <button className="ml-0.5 md:ml-1 inline-flex items-center gap-1 bg-white px-3 md:px-5 py-2 rounded-full text-[11px] md:text-[12px] font-semibold text-[#0a1b33] border border-slate-200/60 shadow-sm hover:border-slate-300 transition-all" onClick={() => document.getElementById('contact-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
+              <span className="md:hidden">Contact</span>
+              <span className="hidden md:inline">Get in touch</span>
+              <ChevronRight size={13} />
+            </button>
+          </MotionNav>
+        </div>
+      </div>
+
+      {/* Languages marquee label */}
+      <div className="max-w-[1400px] mx-auto mt-6 mb-4 px-1 sm:px-2">
+        <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.22em] sm:tracking-[0.3em]">Languages & runtimes I build with</span>
+      </div>
+
+      {/* Marquee */}
+      <div className="max-w-[1400px] mx-auto">
+        <Marquee />
+      </div>
+
+      {/* Studio body sections */}
+      <StudioBodySlot />
+
+      <ContactSection />
+      <Footer />
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<Hero />);
+</script>
+</body>
+</html>

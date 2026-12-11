@@ -1,0 +1,183 @@
+{
+  "projects": [
+    {
+      "id": "defend-discover",
+      "title": "Defend and Discover",
+      "role": "Electron desktop launcher",
+      "year": "2026",
+      "tags": ["Electron", "Desktop", "Tools"],
+      "archiveTags": ["Desktop"],
+      "cover": "previews/videos/defend-discover.mp4",
+      "summary": "A desktop control hub that launches VaultX, RV Scan, and Cartridge from one polished Electron interface.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Electron / Node / HTML / CSS" },
+      "sections": [
+        { "title": "The goal", "body": "Defend and Discover brings the local security tools into one place, so the portfolio can show the toolkit as a connected workflow." },
+        { "title": "How it works", "body": "The launcher uses an Electron shell, a renderer UI, and a preload bridge to start the bundled apps while keeping the front end clean and contained." },
+        { "title": "What it includes", "body": "VaultX handles password vault workflows, RV Scan handles defensive scanning and review, and Cartridge adds another focused desktop utility to the D&D toolkit." }
+      ],
+      "stats": [["3", "bundled tools"], ["1", "launcher shell"], ["2026", "current build"]],
+      "gallery": ["previews/videos/defend-discover.mp4", "previews/videos/cartridge-10s.mp4", "previews/videos/vaultx-10s.mp4", "previews/videos/rvscan-10s.mp4"],
+      "quote": { "text": "A single launcher for the tools I keep building locally.", "author": "Build note" },
+      "next": "cartridge"
+    },
+    {
+      "id": "cartridge",
+      "title": "Cartridge",
+      "role": "D&D companion app",
+      "year": "2026",
+      "tags": ["Desktop", "Tools", "D&D"],
+      "archiveTags": ["Desktop"],
+      "cover": "previews/videos/cartridge-10s.mp4",
+      "summary": "A companion desktop app bundled into Defend and Discover as another focused utility inside the local toolkit.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Desktop app / D&D toolkit / local workflow" },
+      "sections": [
+        { "title": "The goal", "body": "Cartridge extends Defend and Discover with another app-level utility, making the launcher feel more like a growing toolkit instead of a two-app demo." },
+        { "title": "How it fits", "body": "It sits beside VaultX and RV Scan as one of the apps available from the D&D launcher, keeping the portfolio focused on the real tools in the workspace." },
+        { "title": "Preview source", "body": "The preview comes from the real Cartridge recording." }
+      ],
+      "stats": [["D&D", "bundled app"], ["desktop", "workflow"], ["real", "recording"]],
+      "gallery": ["previews/videos/cartridge-10s.mp4", "previews/videos/defend-discover.mp4"],
+      "quote": { "text": "D&D keeps growing as the tools get packaged together.", "author": "Build note" },
+      "next": "vaultx"
+    },
+    {
+      "id": "vaultx",
+      "title": "VaultX",
+      "role": "Encrypted password manager",
+      "year": "2026",
+      "tags": ["Python", "Security", "Desktop"],
+      "archiveTags": ["Desktop", "Security"],
+      "cover": "previews/videos/vaultx-10s.mp4",
+      "summary": "A local password manager with encrypted vault storage, generator tools, password health checks, and audit screens.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Python / desktop UI / crypto tooling" },
+      "sections": [
+        { "title": "The goal", "body": "VaultX is a local-first password manager focused on practical security: store secrets, check strength, generate safer passwords, and review weak entries." },
+        { "title": "Interface", "body": "The UI is split into vault, health, generator, strength lab, and audit views so the app feels like a complete security utility rather than a single form." },
+        { "title": "Portfolio preview", "body": "The preview uses the real VaultX recording, not a recreated mock screen." }
+      ],
+      "stats": [["video", "real capture"], ["5", "main views"], ["local", "vault workflow"]],
+      "gallery": ["previews/videos/vaultx-10s.mp4", "previews/videos/defend-discover.mp4"],
+      "quote": { "text": "The password workflow stays local and visible.", "author": "Build note" },
+      "next": "rvscan"
+    },
+    {
+      "id": "rvscan",
+      "title": "RV Scan",
+      "role": "Rust malware scanner",
+      "year": "2026",
+      "tags": ["Rust", "YARA-X", "Iced"],
+      "archiveTags": ["Desktop", "Security"],
+      "cover": "previews/videos/rvscan-10s.mp4",
+      "summary": "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Rust / Iced / YARA-X / SQLite" },
+      "sections": [
+        { "title": "The goal", "body": "RV Scan is the defensive tool inside Defend and Discover: a fast local scanner built around Rust and rule-based detection." },
+        { "title": "Core pieces", "body": "The project includes signatures, YARA rules, scan history, and quarantine logic so results can move from detection to review." },
+        { "title": "Preview source", "body": "The preview comes from the real RV Scan recording." }
+      ],
+      "stats": [["Rust", "engine"], ["YARA-X", "rules"], ["SQLite", "history"]],
+      "gallery": ["previews/videos/rvscan-10s.mp4", "previews/videos/defend-discover.mp4"],
+      "quote": { "text": "The scanner side of the defense toolkit.", "author": "Build note" },
+      "next": "omnisect"
+    },
+    {
+      "id": "omnisect",
+      "title": "Omnisect",
+      "role": "Recon automation platform",
+      "year": "2026",
+      "tags": ["React", "Recon", "Security"],
+      "archiveTags": ["Security"],
+      "frame": "wide",
+      "cover": "previews/videos/omnisect-10s.mp4",
+      "summary": "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "React / Vite / Node backend" },
+      "sections": [
+        { "title": "The goal", "body": "Omnisect turns reconnaissance into a visible workflow so a scoped domain or URL can move through discovery, findings, diffing, and report output." },
+        { "title": "Product shape", "body": "The front end emphasizes target setup, phase tracking, prioritized findings, command actions, and report-ready evidence." },
+        { "title": "Preview source", "body": "The preview comes from the real Omnisect recording." }
+      ],
+      "stats": [["12", "pipeline phases"], ["React", "frontend"], ["reports", "export path"]],
+      "gallery": ["previews/videos/omnisect-10s.mp4", "previews/videos/taskrypt-10s.mp4"],
+      "quote": { "text": "Recon work gets easier when the state is visible.", "author": "Build note" },
+      "next": "taskrypt"
+    },
+    {
+      "id": "taskrypt",
+      "title": "Taskrypt",
+      "role": "Escrow bounty platform",
+      "year": "2026",
+      "tags": ["Next.js", "Solidity", "Web3"],
+      "archiveTags": ["Web3"],
+      "frame": "wide",
+      "cover": "previews/videos/taskrypt2-13s.mp4",
+      "summary": "An escrow-backed bounty and task platform built from the Bounty Things project and renamed Taskrypt for the portfolio.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Next.js / Solidity / Viem" },
+      "sections": [
+        { "title": "The goal", "body": "Taskrypt lets teams post funded tasks, receive claims or submissions, review work, and move payment through a clear escrow-backed lifecycle." },
+        { "title": "Smart-contract workflow", "body": "The product frames task state around funding, claiming, submitting, reviewing, paying, refunding, or disputing." },
+        { "title": "Preview source", "body": "The preview comes from the real Taskrypt recording." }
+      ],
+      "stats": [["4", "task states"], ["ETH/ERC-20", "reward paths"], ["Next.js", "front end"]],
+      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-10s.mp4"],
+      "quote": { "text": "Bounties feel safer when the payout path is explicit.", "author": "Build note" },
+      "next": "evince"
+    },
+    {
+      "id": "evince",
+      "title": "Evince",
+      "role": "CTF cryptography workspace",
+      "year": "2026",
+      "tags": ["JavaScript", "CTF", "Security"],
+      "archiveTags": ["Security"],
+      "frame": "wide",
+      "cover": "previews/videos/evince.mp4",
+      "summary": "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "HTML / JS / FastAPI / WebGPU" },
+      "sections": [
+        { "title": "The goal", "body": "Evince is a self-contained CTF workspace. Nothing you paste into it leaves your machine — the identifier, hash cracker, and crypto solver all run locally." },
+        { "title": "Three workspaces", "body": "Identifier detects 300+ formats with confidence scoring. Hash Recovery runs dictionary, mask, and hybrid attacks against MD5, NTLM, SHA, bcrypt, Argon2, and more with WebGPU acceleration. Cryptography handles RSA, classical ciphers, encodings, JWTs, PEM/JWK/PGP keys, and XOR." },
+        { "title": "AI advisor", "body": "A built-in FAB chatbot lets you ask questions about hashes, ciphers, or CTF tactics using your own API key — Anthropic, OpenAI, or Google." }
+      ],
+      "stats": [["300+", "detected formats"], ["WebGPU", "hash acceleration"], ["3", "main workspaces"]],
+      "gallery": ["previews/videos/evince.mp4"],
+      "quote": { "text": "Identify, crack, and solve without sending anything to the cloud.", "author": "Build note" },
+      "next": "lyra"
+    },
+    {
+      "id": "lyra",
+      "title": "Lyra",
+      "role": "Local AI chatbot",
+      "year": "2026",
+      "tags": ["Python", "AI", "FastAPI"],
+      "archiveTags": ["AI"],
+      "frame": "wide",
+      "cover": "previews/videos/lyra.mp4",
+      "summary": "A fully local AI chatbot — no cloud, no API keys, no data leaving your machine. Runs LLMs on your own hardware via Ollama.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Python / FastAPI / SQLite / Ollama / HTML" },
+      "sections": [
+        { "title": "The goal", "body": "Lyra keeps AI conversations private. The model runs on your hardware via Ollama, the backend is FastAPI, and chat history stays in a local SQLite database." },
+        { "title": "Features", "body": "Supports multiple local LLMs (Llama 3.2, Mistral, Phi3, and others), streaming responses, chat search, rename, pin, and export. A share mode opens a temporary Cloudflare tunnel with password protection and rate limiting for testers." },
+        { "title": "Performance modes", "body": "Lite and Eco modes let you tune resource usage, and models are switchable from Settings without restarting the server." }
+      ],
+      "stats": [["local", "no cloud"], ["SQLite", "chat history"], ["Ollama", "model runtime"]],
+      "gallery": ["previews/videos/lyra.mp4"],
+      "quote": { "text": "Your AI conversation stays on your machine, full stop.", "author": "Build note" },
+      "next": "defend-discover"
+    }
+  ],
+  "journal": [
+    { "title": "Defend and Discover ties the desktop tools together", "status": "Shipped", "summary": "Electron launcher with VaultX, RV Scan, and Cartridge surfaced from one control panel.", "date": "May 2026", "img": "previews/videos/defend-discover.mp4", "projectId": "defend-discover" },
+    { "title": "Cartridge joins the D&D toolkit", "status": "Shipped", "summary": "A companion desktop app now shown as its own portfolio project and bundled utility.", "date": "May 2026", "img": "previews/videos/cartridge-10s.mp4", "projectId": "cartridge" },
+    { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-10s.mp4", "projectId": "omnisect" },
+    { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
+    { "title": "Evince identifies and solves CTF crypto", "status": "Shipped", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
+    { "title": "Lyra runs AI chat entirely on your hardware", "status": "Shipped", "summary": "Local LLM chatbot via Ollama with FastAPI backend, SQLite history, and optional Cloudflare share tunnel.", "date": "May 2026", "img": "previews/videos/lyra.mp4", "projectId": "lyra" },
+    { "title": "VaultX keeps the password workflow local", "status": "Shipped", "summary": "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", "date": "May 2026", "img": "previews/videos/vaultx-10s.mp4", "projectId": "vaultx" }
+  ],
+  "stats": [
+    { "num": "8", "label": "Projects featured in this portfolio" },
+    { "num": "3", "label": "Tools bundled inside Defend and Discover" },
+    { "num": "5", "label": "Main languages across the builds" },
+    { "num": "100%", "label": "Recorded from real project assets" }
+  ]
+}

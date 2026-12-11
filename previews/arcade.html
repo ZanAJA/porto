@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 560px; height: 440px; overflow: hidden; background: #0a0814; font-family: 'Courier New', monospace; }
+body {
+  background-color: #0a0814;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 29px, rgba(255,255,255,0.018) 30px),
+    repeating-linear-gradient(90deg, transparent, transparent 29px, rgba(255,255,255,0.018) 30px),
+    radial-gradient(ellipse at 50% 0%, rgba(230,73,152,0.08) 0%, transparent 55%);
+}
+.header { text-align: center; padding: 20px 20px 12px; }
+.arcade-title {
+  font-size: 30px; font-weight: 900; letter-spacing: 0.22em; color: #e64998;
+  text-shadow: 0 0 10px rgba(230,73,152,0.9), 0 0 30px rgba(230,73,152,0.4), 0 0 60px rgba(230,73,152,0.15);
+}
+.arcade-sub { font-size: 9px; letter-spacing: 0.28em; color: rgba(230,73,152,0.38); margin-top: 4px; }
+.insert { font-size: 8px; letter-spacing: 0.2em; color: rgba(255,255,255,0.13); margin-top: 5px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 18px; }
+.card {
+  border-radius: 14px; border: 1px solid rgba(230,73,152,0.11);
+  background: rgba(255,255,255,0.022); padding: 15px 14px;
+  display: flex; align-items: center; gap: 13px; position: relative; overflow: hidden;
+}
+.card::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(230,73,152,0.055), transparent 70%);
+}
+.card:nth-child(2) { border-color: rgba(42,167,255,0.11); }
+.card:nth-child(2)::after { background: radial-gradient(circle at 50% 0%, rgba(42,167,255,0.055), transparent 70%); }
+.card:nth-child(3) { border-color: rgba(255,170,0,0.11); }
+.card:nth-child(3)::after { background: radial-gradient(circle at 50% 0%, rgba(255,170,0,0.055), transparent 70%); }
+.card:nth-child(4) { border-color: rgba(0,204,102,0.11); }
+.card:nth-child(4)::after { background: radial-gradient(circle at 50% 0%, rgba(0,204,102,0.055), transparent 70%); }
+.emoji { font-size: 26px; flex-shrink: 0; position: relative; z-index: 1; }
+.info { position: relative; z-index: 1; }
+.gname { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: rgba(255,255,255,0.82); margin-bottom: 2px; }
+.gdesc { font-size: 8.5px; color: rgba(255,255,255,0.27); letter-spacing: 0.03em; line-height: 1.45; }
+.play {
+  margin-top: 7px; display: inline-flex; align-items: center; gap: 4px;
+  font-size: 8px; letter-spacing: 0.14em; font-weight: 700;
+  padding: 3px 8px; border-radius: 99px;
+  background: rgba(230,73,152,0.1); border: 1px solid rgba(230,73,152,0.22); color: #e64998;
+}
+.card:nth-child(2) .play { background: rgba(42,167,255,0.09);  border-color: rgba(42,167,255,0.22);  color: #2aa7ff; }
+.card:nth-child(3) .play { background: rgba(255,170,0,0.09);   border-color: rgba(255,170,0,0.22);   color: #ffaa00; }
+.card:nth-child(4) .play { background: rgba(0,204,102,0.08);   border-color: rgba(0,204,102,0.2);    color: #00cc66; }
+.footer {
+  display: flex; justify-content: center; align-items: center; gap: 22px;
+  padding: 11px 20px 0; font-size: 8px; color: rgba(255,255,255,0.13); letter-spacing: 0.14em;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="arcade-title">ARCADE</div>
+  <div class="arcade-sub">LOVE2D · LUA GAME ENGINE</div>
+  <div class="insert">— INSERT COIN —</div>
+</div>
+<div class="grid">
+  <div class="card">
+    <div class="emoji">👾</div>
+    <div class="info">
+      <div class="gname">GREEN-MAN</div>
+      <div class="gdesc">Pac-Man maze<br>with ghost AI</div>
+      <div class="play">▶ PLAY</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="emoji">🦍</div>
+    <div class="info">
+      <div class="gname">DONKEY KONG</div>
+      <div class="gdesc">Platform climbing<br>barrel physics</div>
+      <div class="play">▶ PLAY</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="emoji">🧱</div>
+    <div class="info">
+      <div class="gname">TETRIS</div>
+      <div class="gdesc">Block stacking<br>line clearing</div>
+      <div class="play">▶ PLAY</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="emoji">🚀</div>
+    <div class="info">
+      <div class="gname">SPACE INVADERS</div>
+      <div class="gdesc">Shoot-em-up<br>wave mechanics</div>
+      <div class="play">▶ PLAY</div>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <span>🎮 ARROW KEYS TO MOVE</span>
+  <span>⌨ SPACE TO SHOOT</span>
+  <span>ESC TO QUIT</span>
+</div>
+</body>
+</html>
