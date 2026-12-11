@@ -170,7 +170,7 @@ function LogoCard({ logo }) {
           alt={logo.name}
           className={
             "relative z-10 max-h-8 sm:max-h-9 max-w-[55%] object-contain transition duration-300 " +
-            (logo.blend ? "mix-blend-multiply" : "group-hover:brightness-0 group-hover:invert")
+            (logo.blend ? "mix-blend-multiply group-hover:scale-110" : "group-hover:scale-110 group-hover:drop-shadow-[0_6px_14px_rgba(15,23,42,0.22)]")
           }
         />
       ) : (
