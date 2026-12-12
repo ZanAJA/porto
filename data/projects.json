@@ -110,7 +110,7 @@
       "year": "2026",
       "tags": ["Next.js", "MySQL", "CTF"],
       "archiveTags": ["Security", "CTF"],
-      "cover": "previews/images/zanomali-ctf.png",
+      "cover": "previews/videos/zanomali-ctf.mp4",
       "summary": "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
       "meta": { "Role": "Builder", "Timeline": "Aug 2026", "Team": "Solo", "Stack": "Next.js / React / MySQL / Vercel" },
       "sections": [
@@ -119,7 +119,7 @@
         { "title": "Deployment", "body": "Built with Next.js and MySQL, with a JSON fallback for local work, email verification through Resend, and production hosting on Vercel at zanomali.com." }
       ],
       "stats": [["7", "challenge categories"], ["MySQL", "persistent data"], ["live", "zanomali.com"]],
-      "gallery": ["previews/images/zanomali-ctf.png"],
+      "gallery": ["previews/videos/zanomali-ctf.mp4"],
       "quote": { "text": "Every challenge is a new world.", "author": "Build note" },
       "next": "kompekan"
     },
@@ -130,7 +130,7 @@
       "year": "2026",
       "tags": ["React", "Go", "AI"],
       "archiveTags": ["Web"],
-      "cover": "previews/images/kompekan.jpg",
+      "cover": "previews/videos/kompekan.mp4",
       "summary": "An AI platform for students to discover competitions, extract rules from posters and guidebooks, ask questions with cited answers, and find eligible teammates.",
       "meta": { "Role": "Builder", "Timeline": "Oct - Dec 2026", "Team": "Solo", "Stack": "React / TypeScript / Go Gin / PostgreSQL" },
       "sections": [
@@ -139,7 +139,7 @@
         { "title": "Team matching", "body": "Teammate suggestions use skills, interests, and availability, while eligibility rules such as same-university requirements are enforced as hard filters in the Go backend." }
       ],
       "stats": [["Go", "Gin API"], ["AI", "poster extraction"], ["live", "kompekan.vercel.app"]],
-      "gallery": ["previews/images/kompekan.jpg"],
+      "gallery": ["previews/videos/kompekan.mp4"],
       "quote": { "text": "Find the competition, understand the rules, build the team.", "author": "Build note" },
       "next": "desa-sumberboto"
     },
@@ -150,7 +150,7 @@
       "year": "2026",
       "tags": ["WordPress", "PHP", "Web"],
       "archiveTags": ["Web"],
-      "cover": "previews/images/desa-sumberboto.jpg",
+      "cover": "previews/videos/desa-sumberboto.mp4",
       "summary": "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
       "meta": { "Role": "Builder", "Timeline": "Jul - Aug 2026", "Team": "Solo", "Stack": "WordPress / custom PHP theme / Vercel" },
       "sections": [
@@ -159,15 +159,15 @@
         { "title": "Build and deployment", "body": "A custom WordPress theme built locally on XAMPP, then exported as a static site and deployed on Vercel under the sumberboto.web.id domain." }
       ],
       "stats": [["20+", "pages"], ["custom", "WordPress theme"], ["live", "sumberboto.web.id"]],
-      "gallery": ["previews/images/desa-sumberboto.jpg"],
+      "gallery": ["previews/videos/desa-sumberboto.mp4"],
       "quote": { "text": "Village services and stories in one digital space.", "author": "Build note" },
       "next": "vaultx"
     }
   ],
   "journal": [
-    { "title": "Desa Sumberboto gets an official website", "status": "Shipped", "summary": "Custom WordPress theme for village profile, services, news, UMKM, and APBDesa, live at sumberboto.web.id.", "date": "Aug 2026", "img": "previews/images/desa-sumberboto.jpg", "projectId": "desa-sumberboto" },
-    { "title": "Kompekan reads competition posters with AI", "status": "In progress", "summary": "Poster extraction, cited AI chat, and eligibility-aware teammate matching.", "date": "Dec 2026", "img": "previews/images/kompekan.jpg", "projectId": "kompekan" },
-    { "title": "Zanomali CTF goes live", "status": "Shipped", "summary": "Galaxy-themed CTF platform with teams, hints, scoreboard, writeups, and admin tooling.", "date": "Aug 2026", "img": "previews/images/zanomali-ctf.png", "projectId": "zanomali" },
+    { "title": "Desa Sumberboto gets an official website", "status": "Shipped", "summary": "Custom WordPress theme for village profile, services, news, UMKM, and APBDesa, live at sumberboto.web.id.", "date": "Aug 2026", "img": "previews/videos/desa-sumberboto.mp4", "projectId": "desa-sumberboto" },
+    { "title": "Kompekan reads competition posters with AI", "status": "In progress", "summary": "Poster extraction, cited AI chat, and eligibility-aware teammate matching.", "date": "Dec 2026", "img": "previews/videos/kompekan.mp4", "projectId": "kompekan" },
+    { "title": "Zanomali CTF goes live", "status": "Shipped", "summary": "Galaxy-themed CTF platform with teams, hints, scoreboard, writeups, and admin tooling.", "date": "Aug 2026", "img": "previews/videos/zanomali-ctf.mp4", "projectId": "zanomali" },
     { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-10s.mp4", "projectId": "omnisect" },
     { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
     { "title": "Evince identifies and solves CTF crypto", "status": "Shipped", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
