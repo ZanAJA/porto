@@ -47,7 +47,7 @@
       "year": "2026",
       "tags": ["React", "Recon", "Security"],
       "archiveTags": ["Security"],
-      "cover": "previews/videos/omnisect-10s.mp4",
+      "cover": "previews/videos/omnisect-v2.mp4",
       "summary": "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
       "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "React / Vite / Node backend" },
       "sections": [
@@ -56,8 +56,28 @@
         { "title": "Preview source", "body": "The preview comes from the real Omnisect recording." }
       ],
       "stats": [["12", "pipeline phases"], ["React", "frontend"], ["reports", "export path"]],
-      "gallery": ["previews/videos/omnisect-10s.mp4", "previews/videos/taskrypt-10s.mp4"],
+      "gallery": ["previews/videos/omnisect-v2.mp4", "previews/videos/taskrypt-10s.mp4"],
       "quote": { "text": "Recon work gets easier when the state is visible.", "author": "Build note" },
+      "next": "zanomali"
+    },
+    {
+      "id": "zanomali",
+      "title": "Zanomali CTF",
+      "role": "CTF competition platform",
+      "year": "2026",
+      "tags": ["Next.js", "MySQL", "CTF"],
+      "archiveTags": ["Security", "CTF"],
+      "cover": "previews/videos/zanomali-ctf.mp4",
+      "summary": "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
+      "meta": { "Role": "Builder", "Timeline": "Aug 2026", "Team": "Solo", "Stack": "Next.js / React / MySQL / Vercel" },
+      "sections": [
+        { "title": "The goal", "body": "Zanomali CTF is a full competition platform where every challenge category is its own world: web, crypto, forensics, reverse, pwn, OSINT, and misc." },
+        { "title": "Platform features", "body": "Players register, form teams, solve challenges, unlock hints, and follow the scoreboard, while admins manage challenges, uploads, writeups, and actions from one console." },
+        { "title": "Deployment", "body": "Built with Next.js and MySQL, with a JSON fallback for local work, email verification through Resend, and production hosting on Vercel at zanomali.com." }
+      ],
+      "stats": [["7", "challenge categories"], ["MySQL", "persistent data"], ["live", "zanomali.com"]],
+      "gallery": ["previews/videos/zanomali-ctf.mp4"],
+      "quote": { "text": "Every challenge is a new world.", "author": "Build note" },
       "next": "taskrypt"
     },
     {
@@ -77,7 +97,7 @@
         { "title": "Preview source", "body": "The preview comes from the real Taskrypt recording." }
       ],
       "stats": [["4", "task states"], ["ETH/ERC-20", "reward paths"], ["Next.js", "front end"]],
-      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-10s.mp4"],
+      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-v2.mp4"],
       "quote": { "text": "Bounties feel safer when the payout path is explicit.", "author": "Build note" },
       "next": "evince"
     },
@@ -100,26 +120,6 @@
       "stats": [["300+", "detected formats"], ["WebGPU", "hash acceleration"], ["3", "main workspaces"]],
       "gallery": ["previews/videos/evince.mp4"],
       "quote": { "text": "Identify, crack, and solve without sending anything to the cloud.", "author": "Build note" },
-      "next": "zanomali"
-    },
-    {
-      "id": "zanomali",
-      "title": "Zanomali CTF",
-      "role": "CTF competition platform",
-      "year": "2026",
-      "tags": ["Next.js", "MySQL", "CTF"],
-      "archiveTags": ["Security", "CTF"],
-      "cover": "previews/videos/zanomali-ctf.mp4",
-      "summary": "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
-      "meta": { "Role": "Builder", "Timeline": "Aug 2026", "Team": "Solo", "Stack": "Next.js / React / MySQL / Vercel" },
-      "sections": [
-        { "title": "The goal", "body": "Zanomali CTF is a full competition platform where every challenge category is its own world: web, crypto, forensics, reverse, pwn, OSINT, and misc." },
-        { "title": "Platform features", "body": "Players register, form teams, solve challenges, unlock hints, and follow the scoreboard, while admins manage challenges, uploads, writeups, and actions from one console." },
-        { "title": "Deployment", "body": "Built with Next.js and MySQL, with a JSON fallback for local work, email verification through Resend, and production hosting on Vercel at zanomali.com." }
-      ],
-      "stats": [["7", "challenge categories"], ["MySQL", "persistent data"], ["live", "zanomali.com"]],
-      "gallery": ["previews/videos/zanomali-ctf.mp4"],
-      "quote": { "text": "Every challenge is a new world.", "author": "Build note" },
       "next": "kompekan"
     },
     {
@@ -167,7 +167,7 @@
     { "title": "Desa Sumberboto gets an official website", "status": "Shipped", "summary": "Custom WordPress theme for village profile, services, news, UMKM, and APBDesa, live at sumberboto.web.id.", "date": "Aug 2026", "img": "previews/videos/desa-sumberboto.mp4", "projectId": "desa-sumberboto" },
     { "title": "Kompekan reads competition posters with AI", "status": "In progress", "summary": "Poster extraction, cited AI chat, and eligibility-aware teammate matching.", "date": "Dec 2026", "img": "previews/videos/kompekan.mp4", "projectId": "kompekan" },
     { "title": "Zanomali CTF goes live", "status": "Shipped", "summary": "Galaxy-themed CTF platform with teams, hints, scoreboard, writeups, and admin tooling.", "date": "Aug 2026", "img": "previews/videos/zanomali-ctf.mp4", "projectId": "zanomali" },
-    { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-10s.mp4", "projectId": "omnisect" },
+    { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-v2.mp4", "projectId": "omnisect" },
     { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
     { "title": "Evince identifies and solves CTF crypto", "status": "Shipped", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
     { "title": "VaultX keeps the password workflow local", "status": "Shipped", "summary": "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", "date": "May 2026", "img": "previews/videos/vaultx-10s.mp4", "projectId": "vaultx" }

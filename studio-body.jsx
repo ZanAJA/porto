@@ -182,7 +182,7 @@ function ProjectMedia({ src, label, className = "block w-full h-full object-cove
 const PROJECT_PREVIEWS = [
   { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
   { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
-  { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4" },
+  { label: "Omnisect",            cover: "previews/videos/omnisect-v2.mp4" },
   { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
   { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
   { label: "Zanomali CTF",        cover: "previews/videos/zanomali-ctf.mp4" },
@@ -500,8 +500,14 @@ const SELECTED_WORK = [
   {
     id: "omnisect", title: "Omnisect", role: "Recon automation platform", year: "2026",
     tags: ["React", "Recon", "Security"],
-    cover: "previews/videos/omnisect-10s.mp4",
+    cover: "previews/videos/omnisect-v2.mp4",
     summary: "An authorized reconnaissance dashboard that turns a domain or URL into live hosts, endpoints, technologies, prioritized findings, and exportable evidence.",
+  },
+  {
+    id: "zanomali", title: "Zanomali CTF", role: "CTF competition platform", year: "2026",
+    tags: ["Next.js", "MySQL", "CTF"],
+    cover: "previews/videos/zanomali-ctf.mp4",
+    summary: "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
   },
   {
     id: "taskrypt", title: "Taskrypt", role: "Escrow bounty platform", year: "2026",
@@ -516,12 +522,6 @@ const SELECTED_WORK = [
     frame: "wide",
     cover: "previews/videos/evince.mp4",
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
-  },
-  {
-    id: "zanomali", title: "Zanomali CTF", role: "CTF competition platform", year: "2026",
-    tags: ["Next.js", "MySQL", "CTF"],
-    cover: "previews/videos/zanomali-ctf.mp4",
-    summary: "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
   },
   {
     id: "kompekan", title: "Kompekan", role: "AI competition & team platform", year: "2026",
@@ -589,7 +589,7 @@ function SelectedWork({ projects = SELECTED_WORK }) {
 }
 
 const JOURNAL = [
-  { title: "Omnisect turns recon into a dashboard",                status: "Shipped",     summary: "Authorized attack-surface mapping with targets, findings, history, and reports.", date: "May 2026",     img: "previews/videos/omnisect-10s.mp4", projectId: "omnisect" },
+  { title: "Omnisect turns recon into a dashboard",                status: "Shipped",     summary: "Authorized attack-surface mapping with targets, findings, history, and reports.", date: "May 2026",     img: "previews/videos/omnisect-v2.mp4", projectId: "omnisect" },
   { title: "Taskrypt packages bounties around escrow",             status: "In progress", summary: "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", date: "Now building", img: "previews/videos/taskrypt-10s.mp4", projectId: "taskrypt" },
   { title: "VaultX keeps the password workflow local",             status: "Shipped",     summary: "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", date: "May 2026",     img: "previews/videos/vaultx-10s.mp4", projectId: "vaultx" },
 ];
