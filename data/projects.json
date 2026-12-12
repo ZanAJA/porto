@@ -47,7 +47,6 @@
       "year": "2026",
       "tags": ["React", "Recon", "Security"],
       "archiveTags": ["Security"],
-      "frame": "wide",
       "cover": "previews/videos/omnisect-10s.mp4",
       "summary": "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
       "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "React / Vite / Node backend" },

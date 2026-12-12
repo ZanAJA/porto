@@ -182,7 +182,7 @@ function ProjectMedia({ src, label, className = "block w-full h-full object-cove
 const PROJECT_PREVIEWS = [
   { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
   { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
-  { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4", frame: "wide" },
+  { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4" },
   { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
   { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
   { label: "Zanomali CTF",        cover: "previews/videos/zanomali-ctf.mp4" },
@@ -500,7 +500,6 @@ const SELECTED_WORK = [
   {
     id: "omnisect", title: "Omnisect", role: "Recon automation platform", year: "2026",
     tags: ["React", "Recon", "Security"],
-    frame: "wide",
     cover: "previews/videos/omnisect-10s.mp4",
     summary: "An authorized reconnaissance dashboard that turns a domain or URL into live hosts, endpoints, technologies, prioritized findings, and exportable evidence.",
   },

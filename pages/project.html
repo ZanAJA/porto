@@ -96,7 +96,6 @@ Object.assign(PROJECTS, {
     role: "Recon automation platform",
     year: "2026",
     tags: ["React", "Recon", "Security"],
-    frame: "wide",
     cover: "../previews/videos/omnisect-10s.mp4",
     summary: "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "React / Vite / Node backend" },
@@ -205,7 +204,7 @@ Object.assign(PROJECTS, {
 });
 
 const pageAsset = (src) => src.startsWith('../') || src.startsWith('/') ? src : `../${src}`;
-const isWideMedia = (src, project) => project?.frame === 'wide' || /(?:omnisect|taskrypt)/i.test(src);
+const isWideMedia = (src, project) => project?.frame === 'wide' || /taskrypt/i.test(src);
 const frameClass = (src, project) => {
   const f = project?.frame;
   if (f === 'screen') return 'aspect-video';
