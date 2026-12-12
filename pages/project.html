@@ -60,6 +60,7 @@ Object.assign(PROJECTS, {
     role: "Encrypted password manager",
     year: "2026",
     tags: ["Python", "Security", "Desktop"],
+    github: "https://github.com/ZanAJA/VaultX",
     cover: "../previews/videos/vaultx-10s.mp4",
     summary: "A local password manager with encrypted vault storage, generator tools, password health checks, and audit screens.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Python / desktop UI / crypto tooling" },
@@ -78,6 +79,7 @@ Object.assign(PROJECTS, {
     role: "Rust malware scanner",
     year: "2026",
     tags: ["Rust", "YARA-X", "Iced"],
+    github: "https://github.com/ZanAJA/RV-Scan",
     cover: "../previews/videos/rvscan-10s.mp4",
     summary: "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Rust / Iced / YARA-X / SQLite" },
@@ -96,6 +98,7 @@ Object.assign(PROJECTS, {
     role: "Recon automation platform",
     year: "2026",
     tags: ["React", "Recon", "Security"],
+    github: "https://github.com/ZanAJA/Omnisect",
     cover: "../previews/videos/omnisect-v2.mp4",
     summary: "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "React / Vite / Node backend" },
@@ -115,6 +118,7 @@ Object.assign(PROJECTS, {
     year: "2026",
     tags: ["Next.js", "Solidity", "Web3"],
     frame: "wide",
+    github: "https://github.com/ZanAJA/Taskrypt",
     cover: "../previews/videos/taskrypt-10s.mp4",
     summary: "An escrow-backed bounty and task platform built from the Bounty Things project and renamed Taskrypt for the portfolio.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "Next.js / Solidity / Viem" },
@@ -134,6 +138,7 @@ Object.assign(PROJECTS, {
     year: "2026",
     tags: ["JavaScript", "CTF", "Security"],
     frame: "wide",
+    github: "https://github.com/ZanAJA/Evince",
     cover: "../previews/videos/evince.mp4",
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
     meta: { Role: "Builder", Timeline: "May 2026", Team: "Solo", Stack: "HTML / JS / FastAPI / WebGPU" },
@@ -170,6 +175,7 @@ Object.assign(PROJECTS, {
     role: "AI competition & team platform",
     year: "2026",
     tags: ["React", "Go", "AI"],
+    github: "https://github.com/ZanAJA/LombaKuy",
     cover: "../previews/videos/kompekan.mp4",
     summary: "An AI platform for students to discover competitions, extract rules from posters and guidebooks, ask questions with cited answers, and find eligible teammates.",
     meta: { Role: "Builder", Timeline: "Oct - Dec 2026", Team: "Solo", Stack: "React / TypeScript / Go Gin / PostgreSQL" },
@@ -296,6 +302,10 @@ document.getElementById('root').innerHTML = `
     <div class="flex flex-wrap items-center gap-1.5 mb-5">${tagsHtml}</div>
     <h1 class="font-display text-[40px] sm:text-[48px] md:text-[80px] lg:text-[96px] leading-[0.98] md:leading-[0.95] tracking-tight font-medium mb-6">${p.title}</h1>
     <p class="text-[16px] md:text-[18px] leading-relaxed text-slate-500 max-w-2xl">${p.summary}</p>
+    ${p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 rounded-full px-5 py-2.5 bg-[#0a1b33] text-white text-[13px] font-semibold shadow-sm hover:bg-[#13294a] transition-colors">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-1.97c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      View on GitHub
+    </a>` : ''}
   </section>
 
   <!-- Cover -->
