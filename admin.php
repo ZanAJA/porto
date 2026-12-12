@@ -1,7 +1,12 @@
 <?php
 session_start();
 
-define('ADMIN_PASSWORD', 'izyan2026');
+// Password tidak disimpan di repo. Buat file admin.local.php (sudah di .gitignore) berisi:
+//   <?php return 'password-kamu';
+// Atau set environment variable ADMIN_PASSWORD. Tanpa keduanya, login admin dimatikan.
+$localConfig = __DIR__ . '/admin.local.php';
+$adminPassword = is_file($localConfig) ? (string) require $localConfig : (string) getenv('ADMIN_PASSWORD');
+define('ADMIN_PASSWORD', $adminPassword);
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (isset($_POST['logout'])) {
@@ -10,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
     if (isset($_POST['password'])) {
-        if ($_POST['password'] === ADMIN_PASSWORD) {
+        if (ADMIN_PASSWORD !== '' && hash_equals(ADMIN_PASSWORD, (string) $_POST['password'])) {
             $_SESSION['admin'] = true;
         } else {
             $loginError = 'Wrong password.';

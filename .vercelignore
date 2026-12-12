@@ -6,3 +6,5 @@ previews/recordings/
 previews/gifs/
 previews/real-source-frames/
 gif-source-frames/
+*.php
+api/
