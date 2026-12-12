@@ -51,16 +51,17 @@
         Every project, every year.
       </h1>
       <p class="text-[14px] text-slate-500 max-w-sm">
-        Featured builds from my local workspace: VaultX, RV Scan, Omnisect, Taskrypt, and Evince.
+        Featured builds from my local workspace: VaultX, RV Scan, Omnisect, Taskrypt, Evince, Zanomali CTF, Kompekan, and the Desa Sumberboto website.
       </p>
     </div>
   </section>
 
   <!-- Filters -->
   <div class="mb-10 flex flex-wrap items-center gap-2 fade-up" style="animation-delay: 0.1s" id="filters">
-    <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-[#0a152d] text-white border-[#0a152d]">All - 5</button>
+    <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-[#0a152d] text-white border-[#0a152d]">All - 8</button>
     <button data-filter="Desktop" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Desktop</button>
     <button data-filter="Security" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Security</button>
+    <button data-filter="Web" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Web</button>
     <button data-filter="Web3" class="filter-btn px-4 py-2 rounded-full text-[12px] font-semibold border bg-white text-slate-600 border-slate-200 hover:border-slate-300 transition-colors">Web3</button>
   </div>
 
@@ -81,6 +82,9 @@ let PROJECTS = [
   { id: "omnisect",        title: "Omnisect",            role: "Recon automation platform",  year: "2026", tags: ["Security"],            frame: "wide", cover: "../previews/videos/omnisect-10s.mp4" },
   { id: "taskrypt",        title: "Taskrypt",            role: "Escrow bounty platform",     year: "2026", tags: ["Web3"],                frame: "wide", cover: "../previews/videos/taskrypt2-13s.mp4" },
   { id: "evince",          title: "Evince",              role: "CTF cryptography workspace", year: "2026", tags: ["Security", "CTF"],     frame: "wide", cover: "../previews/videos/evince.mp4" },
+  { id: "zanomali",        title: "Zanomali CTF",        role: "CTF competition platform",   year: "2026", tags: ["Security", "CTF"],     cover: "../previews/images/zanomali-ctf.png" },
+  { id: "kompekan", title: "Kompekan", role: "AI competition & team platform", year: "2026", tags: ["Web"], cover: "../previews/images/kompekan.jpg" },
+  { id: "desa-sumberboto", title: "Web Profil Desa Sumberboto", role: "Official village website", year: "2026", tags: ["Web"], cover: "../previews/images/desa-sumberboto.jpg" },
 ];
 
 const grid = document.getElementById('grid');

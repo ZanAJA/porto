@@ -185,6 +185,9 @@ const PROJECT_PREVIEWS = [
   { label: "Omnisect",            cover: "previews/videos/omnisect-10s.mp4", frame: "wide" },
   { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
   { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
+  { label: "Zanomali CTF",        cover: "previews/images/zanomali-ctf.png" },
+  { label: "Kompekan", cover: "previews/images/kompekan.jpg" },
+  { label: "Web Profil Desa Sumberboto", cover: "previews/images/desa-sumberboto.jpg" },
 ];
 
 const CERTIFICATES = [
@@ -514,6 +517,24 @@ const SELECTED_WORK = [
     frame: "wide",
     cover: "previews/videos/evince.mp4",
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
+  },
+  {
+    id: "zanomali", title: "Zanomali CTF", role: "CTF competition platform", year: "2026",
+    tags: ["Next.js", "MySQL", "CTF"],
+    cover: "previews/images/zanomali-ctf.png",
+    summary: "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
+  },
+  {
+    id: "kompekan", title: "Kompekan", role: "AI competition & team platform", year: "2026",
+    tags: ["React", "Go", "AI"],
+    cover: "previews/images/kompekan.jpg",
+    summary: "An AI platform for students to discover competitions, extract rules from posters and guidebooks, ask questions with cited answers, and find eligible teammates.",
+  },
+  {
+    id: "desa-sumberboto", title: "Web Profil Desa Sumberboto", role: "Official village website", year: "2026",
+    tags: ["WordPress", "PHP", "Web"],
+    cover: "previews/images/desa-sumberboto.jpg",
+    summary: "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
   },
 ];
 
