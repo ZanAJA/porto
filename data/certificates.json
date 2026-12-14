@@ -1,6 +1,138 @@
 {
   "certificates": [
     {
+      "title": "COSMOS 2024 Capture The Flag",
+      "issuer": "COSMOS 2024",
+      "date": "2024",
+      "area": "CTF · 2nd Place",
+      "summary": "Second place award for Capture The Flag competition performance.",
+      "pdf": "certificates/SERTIFIKAT COSMOS 2024 - Aldin Izyan Noor.pdf",
+      "preview": "certificates/previews/cosmos-2024-ctf.png",
+      "previewRatio": "2021 / 1430",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "TCC 2026 Vibe Code",
+      "issuer": "UKM Creative Computer Club, Universitas Trunojoyo Madura",
+      "date": "31 Oct 2026",
+      "area": "Vibe Code · Harapan 3",
+      "summary": "National vibe coding competition at Trunodjoyo Creative Competition. Reached the final and placed Harapan 3.",
+      "pdf": "certificates/tcc-2026-harapan-3.jpg",
+      "preview": "certificates/previews/tcc-2026-harapan-3.jpg",
+      "previewRatio": "1400 / 990",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "RECURSION 2.0 Capture The Flag",
+      "issuer": "HMIF FT Universitas Hasanuddin",
+      "date": "Nov 2026",
+      "area": "CTF · Participant",
+      "summary": "Competed with team \"when yah final\" in the RECURSION 2.0 CTF, September to November 2026.",
+      "pdf": "certificates/recursion2-2026.jpg",
+      "preview": "certificates/previews/recursion2-2026.jpg",
+      "previewRatio": "1400 / 987",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "COMPFEST 18 Capture The Flag",
+      "issuer": "COMPFEST 18",
+      "date": "Sep 2026",
+      "area": "CTF · Participant",
+      "summary": "Participant in the COMPFEST 18 Capture The Flag competition, August to September 2026.",
+      "pdf": "certificates/compfest18-2026.pdf",
+      "preview": "certificates/previews/compfest18-2026.jpg",
+      "previewRatio": "1400 / 990",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "I-FEST#13 Capture The Flag",
+      "issuer": "Universitas Atma Jaya Yogyakarta",
+      "date": "24 May 2025",
+      "area": "CTF · National",
+      "summary": "National CTF \"Hack and Seek: Conquering Layers by Breaking Barriers\", competing for Institut Teknologi Brawijaya.",
+      "pdf": "certificates/ifest13-2025.pdf",
+      "preview": "certificates/previews/ifest13-2025.jpg",
+      "previewRatio": "1400 / 990",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "FIND IT! 2025 Capture The Flag",
+      "issuer": "KMTETI FT Universitas Gadjah Mada",
+      "date": "17 May 2025",
+      "area": "CTF · Participant",
+      "summary": "Participant in the Future Innovation and Discovery IT! Capture The Flag competition.",
+      "pdf": "certificates/findit-2025.pdf",
+      "preview": "certificates/previews/findit-2025.jpg",
+      "previewRatio": "1400 / 915",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "Arkavidia 9.0 Capture The Flag",
+      "issuer": "HMIF Institut Teknologi Bandung",
+      "date": "4 May 2025",
+      "area": "CTF · Participant",
+      "summary": "Participant in the Arkavidia 9.0 Capture The Flag competition.",
+      "pdf": "certificates/arkavidia9-2025.pdf",
+      "preview": "certificates/previews/arkavidia9-2025.jpg",
+      "previewRatio": "1400 / 993",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "TECHCOMFEST 2025 Capture The Flag",
+      "issuer": "TECHCOMFEST 2025",
+      "date": "20 Jan 2025",
+      "area": "CTF · Participant",
+      "summary": "Participant in the TECHCOMFEST CTF \"Digital Horizons: Pioneering New Frontiers\".",
+      "pdf": "certificates/techcomfest-2025.pdf",
+      "preview": "certificates/previews/techcomfest-2025.jpg",
+      "previewRatio": "1400 / 989",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "NETCOMP 3.0 Cyber Security",
+      "issuer": "DTETI Universitas Gadjah Mada",
+      "date": "5 Jan 2025",
+      "area": "Cybersecurity · Participant",
+      "summary": "Participant in the cyber security competition at National Networking Competition 3.0.",
+      "pdf": "certificates/netcomp3-2025.pdf",
+      "preview": "certificates/previews/netcomp3-2025.jpg",
+      "previewRatio": "1400 / 975",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "INTERFEST 2024 Capture The Flag",
+      "issuer": "HIMA IF, INTERFEST 2024",
+      "date": "Dec 2024",
+      "area": "CTF · Participant",
+      "summary": "Participant with team \"Daftar Buat Liat Wu Orang Lain\" in the INTERFEST 2024 CTF.",
+      "pdf": "certificates/interfest-2024.pdf",
+      "preview": "certificates/previews/interfest-2024.jpg",
+      "previewRatio": "1400 / 991",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
+      "title": "World Wide CTF 2024",
+      "issuer": "World Wide Flags",
+      "date": "1 Dec 2024",
+      "area": "CTF · International",
+      "summary": "Participant in the international Jeopardy-style World Wide CTF, 30 November to 1 December 2024.",
+      "pdf": "certificates/wwctf-2024.pdf",
+      "preview": "certificates/previews/wwctf-2024.jpg",
+      "previewRatio": "1400 / 989",
+      "credentialId": "",
+      "category": "competition"
+    },
+    {
       "title": "Web Application Pentesting",
       "issuer": "TryHackMe",
       "date": "21 May 2026",
@@ -9,7 +141,8 @@
       "credentialId": "THM-AWMAF3PTMS",
       "pdf": "certificates/THM-AWMAF3PTMS.pdf",
       "preview": "certificates/previews/web-application-pentesting.png",
-      "previewRatio": "1560 / 1105"
+      "previewRatio": "1560 / 1105",
+      "category": "course"
     },
     {
       "title": "Jr Penetration Tester",
@@ -20,7 +153,8 @@
       "credentialId": "THM-KVFLDN3LGW",
       "pdf": "certificates/THM-Jr Penetration Tester.pdf",
       "preview": "certificates/previews/jr-penetration-tester.png",
-      "previewRatio": "1560 / 1105"
+      "previewRatio": "1560 / 1105",
+      "category": "course"
     },
     {
       "title": "Cyber Security 101",
@@ -31,7 +165,8 @@
       "credentialId": "THM-QFB0XXRQCM",
       "pdf": "certificates/THM-Cysec101.pdf",
       "preview": "certificates/previews/cyber-security-101.png",
-      "previewRatio": "1560 / 1105"
+      "previewRatio": "1560 / 1105",
+      "category": "course"
     },
     {
       "title": "Web Fundamentals",
@@ -42,7 +177,8 @@
       "credentialId": "THM-JYTSCXPRDB",
       "pdf": "certificates/THM-Web Fundamentals.pdf",
       "preview": "certificates/previews/web-fundamentals.png",
-      "previewRatio": "1560 / 1105"
+      "previewRatio": "1560 / 1105",
+      "category": "course"
     },
     {
       "title": "Pre Security",
@@ -53,18 +189,8 @@
       "credentialId": "THM-AAHAG5M5VZ",
       "pdf": "certificates/THM Pre Security Certificate.pdf",
       "preview": "certificates/previews/pre-security.png",
-      "previewRatio": "1560 / 1105"
-    },
-    {
-      "title": "COSMOS 2024 Capture The Flag",
-      "issuer": "COSMOS 2024",
-      "date": "2024",
-      "area": "CTF Award",
-      "summary": "Second place award for Capture The Flag competition performance.",
-      "credentialId": "",
-      "pdf": "certificates/SERTIFIKAT COSMOS 2024 - Aldin Izyan Noor.pdf",
-      "preview": "certificates/previews/cosmos-2024-ctf.png",
-      "previewRatio": "2021 / 1430"
+      "previewRatio": "1560 / 1105",
+      "category": "course"
     }
   ]
 }

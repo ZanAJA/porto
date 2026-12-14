@@ -191,12 +191,22 @@ const PROJECT_PREVIEWS = [
 ];
 
 const CERTIFICATES = [
-  { title: "Web Application Pentesting", issuer: "TryHackMe", date: "21 May 2026", area: "Web AppSec", summary: "Hands-on web application testing path focused on finding, validating, and explaining real security issues.", credentialId: "THM-AWMAF3PTMS", pdf: "certificates/THM-AWMAF3PTMS.pdf", preview: "certificates/previews/web-application-pentesting.png", previewRatio: "1560 / 1105" },
-  { title: "Jr Penetration Tester", issuer: "TryHackMe", date: "14 Nov 2025", area: "Pentesting", summary: "Practical penetration testing workflow covering enumeration, exploitation, privilege escalation, and reporting.", credentialId: "THM-KVFLDN3LGW", pdf: "certificates/THM-Jr Penetration Tester.pdf", preview: "certificates/previews/jr-penetration-tester.png", previewRatio: "1560 / 1105" },
-  { title: "Cyber Security 101", issuer: "TryHackMe", date: "14 Aug 2025", area: "Cybersecurity", summary: "Core cybersecurity training across defensive concepts, common attack paths, and hands-on security fundamentals.", credentialId: "THM-QFB0XXRQCM", pdf: "certificates/THM-Cysec101.pdf", preview: "certificates/previews/cyber-security-101.png", previewRatio: "1560 / 1105" },
-  { title: "Web Fundamentals", issuer: "TryHackMe", date: "29 Aug 2025", area: "Web Basics", summary: "Foundation work in HTTP, web technologies, and browser-server behavior that supports web security testing.", credentialId: "THM-JYTSCXPRDB", pdf: "certificates/THM-Web Fundamentals.pdf", preview: "certificates/previews/web-fundamentals.png", previewRatio: "1560 / 1105" },
-  { title: "Pre Security", issuer: "TryHackMe", date: "22 Feb 2025", area: "Security Basics", summary: "Introductory security path covering networking, Linux, web basics, and the baseline concepts behind security work.", credentialId: "THM-AAHAG5M5VZ", pdf: "certificates/THM Pre Security Certificate.pdf", preview: "certificates/previews/pre-security.png", previewRatio: "1560 / 1105" },
-  { title: "COSMOS 2024 Capture The Flag", issuer: "COSMOS 2024", date: "2024", area: "CTF Award", summary: "Second place award for Capture The Flag competition performance.", credentialId: "", pdf: "certificates/SERTIFIKAT COSMOS 2024 - Aldin Izyan Noor.pdf", preview: "certificates/previews/cosmos-2024-ctf.png", previewRatio: "2021 / 1430" },
+  { category: "competition", title: "COSMOS 2024 Capture The Flag", issuer: "COSMOS 2024", date: "2024", area: "CTF · 2nd Place", summary: "Second place award for Capture The Flag competition performance.", credentialId: "", pdf: "certificates/SERTIFIKAT COSMOS 2024 - Aldin Izyan Noor.pdf", preview: "certificates/previews/cosmos-2024-ctf.png", previewRatio: "2021 / 1430" },
+  { category: "competition", title: "TCC 2026 Vibe Code", issuer: "UKM Creative Computer Club, Universitas Trunojoyo Madura", date: "31 Oct 2026", area: "Vibe Code · Harapan 3", summary: "National vibe coding competition at Trunodjoyo Creative Competition. Reached the final and placed Harapan 3.", credentialId: "", pdf: "certificates/tcc-2026-harapan-3.jpg", preview: "certificates/previews/tcc-2026-harapan-3.jpg", previewRatio: "1400 / 990" },
+  { category: "competition", title: "RECURSION 2.0 Capture The Flag", issuer: "HMIF FT Universitas Hasanuddin", date: "Nov 2026", area: "CTF · Participant", summary: "Competed with team \"when yah final\" in the RECURSION 2.0 CTF, September to November 2026.", credentialId: "", pdf: "certificates/recursion2-2026.jpg", preview: "certificates/previews/recursion2-2026.jpg", previewRatio: "1400 / 987" },
+  { category: "competition", title: "COMPFEST 18 Capture The Flag", issuer: "COMPFEST 18", date: "Sep 2026", area: "CTF · Participant", summary: "Participant in the COMPFEST 18 Capture The Flag competition, August to September 2026.", credentialId: "", pdf: "certificates/compfest18-2026.pdf", preview: "certificates/previews/compfest18-2026.jpg", previewRatio: "1400 / 990" },
+  { category: "competition", title: "I-FEST#13 Capture The Flag", issuer: "Universitas Atma Jaya Yogyakarta", date: "24 May 2025", area: "CTF · National", summary: "National CTF \"Hack and Seek: Conquering Layers by Breaking Barriers\", competing for Institut Teknologi Brawijaya.", credentialId: "", pdf: "certificates/ifest13-2025.pdf", preview: "certificates/previews/ifest13-2025.jpg", previewRatio: "1400 / 990" },
+  { category: "competition", title: "FIND IT! 2025 Capture The Flag", issuer: "KMTETI FT Universitas Gadjah Mada", date: "17 May 2025", area: "CTF · Participant", summary: "Participant in the Future Innovation and Discovery IT! Capture The Flag competition.", credentialId: "", pdf: "certificates/findit-2025.pdf", preview: "certificates/previews/findit-2025.jpg", previewRatio: "1400 / 915" },
+  { category: "competition", title: "Arkavidia 9.0 Capture The Flag", issuer: "HMIF Institut Teknologi Bandung", date: "4 May 2025", area: "CTF · Participant", summary: "Participant in the Arkavidia 9.0 Capture The Flag competition.", credentialId: "", pdf: "certificates/arkavidia9-2025.pdf", preview: "certificates/previews/arkavidia9-2025.jpg", previewRatio: "1400 / 993" },
+  { category: "competition", title: "TECHCOMFEST 2025 Capture The Flag", issuer: "TECHCOMFEST 2025", date: "20 Jan 2025", area: "CTF · Participant", summary: "Participant in the TECHCOMFEST CTF \"Digital Horizons: Pioneering New Frontiers\".", credentialId: "", pdf: "certificates/techcomfest-2025.pdf", preview: "certificates/previews/techcomfest-2025.jpg", previewRatio: "1400 / 989" },
+  { category: "competition", title: "NETCOMP 3.0 Cyber Security", issuer: "DTETI Universitas Gadjah Mada", date: "5 Jan 2025", area: "Cybersecurity · Participant", summary: "Participant in the cyber security competition at National Networking Competition 3.0.", credentialId: "", pdf: "certificates/netcomp3-2025.pdf", preview: "certificates/previews/netcomp3-2025.jpg", previewRatio: "1400 / 975" },
+  { category: "competition", title: "INTERFEST 2024 Capture The Flag", issuer: "HIMA IF, INTERFEST 2024", date: "Dec 2024", area: "CTF · Participant", summary: "Participant with team \"Daftar Buat Liat Wu Orang Lain\" in the INTERFEST 2024 CTF.", credentialId: "", pdf: "certificates/interfest-2024.pdf", preview: "certificates/previews/interfest-2024.jpg", previewRatio: "1400 / 991" },
+  { category: "competition", title: "World Wide CTF 2024", issuer: "World Wide Flags", date: "1 Dec 2024", area: "CTF · International", summary: "Participant in the international Jeopardy-style World Wide CTF, 30 November to 1 December 2024.", credentialId: "", pdf: "certificates/wwctf-2024.pdf", preview: "certificates/previews/wwctf-2024.jpg", previewRatio: "1400 / 989" },
+  { category: "course", title: "Web Application Pentesting", issuer: "TryHackMe", date: "21 May 2026", area: "Web AppSec", summary: "Hands-on web application testing path focused on finding, validating, and explaining real security issues.", credentialId: "THM-AWMAF3PTMS", pdf: "certificates/THM-AWMAF3PTMS.pdf", preview: "certificates/previews/web-application-pentesting.png", previewRatio: "1560 / 1105" },
+  { category: "course", title: "Jr Penetration Tester", issuer: "TryHackMe", date: "14 Nov 2025", area: "Pentesting", summary: "Practical penetration testing workflow covering enumeration, exploitation, privilege escalation, and reporting.", credentialId: "THM-KVFLDN3LGW", pdf: "certificates/THM-Jr Penetration Tester.pdf", preview: "certificates/previews/jr-penetration-tester.png", previewRatio: "1560 / 1105" },
+  { category: "course", title: "Cyber Security 101", issuer: "TryHackMe", date: "14 Aug 2025", area: "Cybersecurity", summary: "Core cybersecurity training across defensive concepts, common attack paths, and hands-on security fundamentals.", credentialId: "THM-QFB0XXRQCM", pdf: "certificates/THM-Cysec101.pdf", preview: "certificates/previews/cyber-security-101.png", previewRatio: "1560 / 1105" },
+  { category: "course", title: "Web Fundamentals", issuer: "TryHackMe", date: "29 Aug 2025", area: "Web Basics", summary: "Foundation work in HTTP, web technologies, and browser-server behavior that supports web security testing.", credentialId: "THM-JYTSCXPRDB", pdf: "certificates/THM-Web Fundamentals.pdf", preview: "certificates/previews/web-fundamentals.png", previewRatio: "1560 / 1105" },
+  { category: "course", title: "Pre Security", issuer: "TryHackMe", date: "22 Feb 2025", area: "Security Basics", summary: "Introductory security path covering networking, Linux, web basics, and the baseline concepts behind security work.", credentialId: "THM-AAHAG5M5VZ", pdf: "certificates/THM Pre Security Certificate.pdf", preview: "certificates/previews/pre-security.png", previewRatio: "1560 / 1105" },
 ];
 
 // ----- 1. Project marquee -----
@@ -390,11 +400,13 @@ function CertificatePreview({ certificate }) {
   ) : card;
 }
 
-function CertificateMarquee({ certificates = CERTIFICATES }) {
-  const items = [...certificates, ...certificates];
+function CertificateTrack({ certificates, baseSpeed = 0.8 }) {
+  // Repeat short lists so one copy is wider than the viewport, then double it for the seamless loop.
+  const base = [];
+  while (certificates.length && base.length < 6) base.push(...certificates);
+  const items = [...base, ...base];
   const trackRef = React.useRef(null);
   const posRef = React.useRef(0);
-  const baseSpeed = 0.8;
   const speedRef = React.useRef(baseSpeed);
   const pausedRef = React.useRef(false);
   const rafRef = React.useRef(null);
@@ -404,7 +416,7 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
   React.useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    const section = track.closest("section") || track.parentElement;
+    const section = track.parentElement;
 
     const measureHalf = () => { halfWidthRef.current = track.scrollWidth / 2; };
     measureHalf();
@@ -460,25 +472,59 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
       track.removeEventListener("touchend",    onTouchEnd);
       track.removeEventListener("touchcancel", onTouchEnd);
     };
-  }, []);
+  }, [items.length, baseSpeed]);
+
+  return (
+    <div className="overflow-hidden" style={{ cursor: "grab" }}>
+      <div ref={trackRef} className="flex will-change-transform" style={{ width: "max-content" }}>
+        {items.map((certificate, i) => (
+          <div key={`${certificate.title}-${i}`} className="w-[300px] sm:w-[360px] mx-2 sm:mx-3 shrink-0">
+            <CertificatePreview certificate={certificate} />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function CertificateGroupHeader({ label, count, description }) {
+  return (
+    <div className="max-w-[1400px] mx-auto px-1 sm:px-2 mb-5">
+      <div className="flex items-baseline gap-3">
+        <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.24em] sm:tracking-[0.3em]">{label}</span>
+        <span className="text-[10px] font-semibold text-slate-400 tabular-nums">{String(count).padStart(2, "0")}</span>
+      </div>
+      <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed text-slate-500 max-w-xl">{description}</p>
+    </div>
+  );
+}
+
+function CertificateMarquee({ certificates = CERTIFICATES }) {
+  const competitions = certificates.filter((c) => c.category === "competition");
+  const courses = certificates.filter((c) => c.category !== "competition");
 
   return (
     <section id="certificates" className="mt-4 md:mt-10 mb-16 md:mb-24">
-      <div className="max-w-[1400px] mx-auto px-1 sm:px-2 mb-5 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+      {competitions.length ? (
+        <div className="mb-12 md:mb-16">
+          <CertificateGroupHeader
+            label="Competition certificates"
+            count={competitions.length}
+            description="CTF and coding competitions I've entered, from national campus events to international CTFs."
+          />
+          <CertificateTrack certificates={competitions} />
+        </div>
+      ) : null}
+      {courses.length ? (
         <div>
-          <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.24em] sm:tracking-[0.3em]">Certificates I&apos;ve completed</span>
-          <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed text-slate-500 max-w-xl">TryHackMe learning paths and CTF recognition that support the security projects in this portfolio.</p>
+          <CertificateGroupHeader
+            label="Courses & learning paths"
+            count={courses.length}
+            description="TryHackMe learning paths that support the security projects in this portfolio."
+          />
+          <CertificateTrack certificates={courses} baseSpeed={0.6} />
         </div>
-      </div>
-      <div className="overflow-hidden" style={{ cursor: "grab" }}>
-        <div ref={trackRef} className="flex will-change-transform" style={{ width: "max-content" }}>
-          {items.map((certificate, i) => (
-            <div key={`${certificate.title}-${i}`} className="w-[300px] sm:w-[360px] mx-2 sm:mx-3 shrink-0">
-              <CertificatePreview certificate={certificate} />
-            </div>
-          ))}
-        </div>
-      </div>
+      ) : null}
     </section>
   );
 }
