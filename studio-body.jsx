@@ -180,14 +180,14 @@ function ProjectMedia({ src, label, className = "block w-full h-full object-cove
 }
 
 const PROJECT_PREVIEWS = [
-  { label: "Omnisect",            cover: "previews/videos/omnisect-v2.mp4" },
-  { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
-  { label: "Kompekan", cover: "previews/videos/kompekan.mp4" },
   { label: "Zanomali CTF",        cover: "previews/videos/zanomali-ctf.mp4" },
-  { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
-  { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
-  { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
+  { label: "Kompekan", cover: "previews/videos/kompekan.mp4" },
+  { label: "Omnisect",            cover: "previews/videos/omnisect-v2.mp4" },
   { label: "Web Profil Desa Sumberboto", cover: "previews/videos/desa-sumberboto.mp4" },
+  { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
+  { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
+  { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
+  { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
 ];
 
 const CERTIFICATES = [
@@ -541,16 +541,10 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
 // ----- 2. Selected work (case studies, clickable → lightbox) -----
 const SELECTED_WORK = [
   {
-    id: "omnisect", title: "Omnisect", role: "Recon automation platform", year: "2026",
-    tags: ["React", "Recon", "Security"],
-    cover: "previews/videos/omnisect-v2.mp4",
-    summary: "An authorized reconnaissance dashboard that turns a domain or URL into live hosts, endpoints, technologies, prioritized findings, and exportable evidence.",
-  },
-  {
-    id: "rvscan", title: "RV Scan", role: "Rust malware scanner", year: "2026",
-    tags: ["Rust", "YARA-X", "Iced"],
-    cover: "previews/videos/rvscan-10s.mp4",
-    summary: "A Rust-powered desktop scanner with signature checks, YARA-X rules, scan history, and quarantine workflow.",
+    id: "zanomali", title: "Zanomali CTF", role: "CTF competition platform", year: "2026",
+    tags: ["Next.js", "MySQL", "CTF"],
+    cover: "previews/videos/zanomali-ctf.mp4",
+    summary: "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
   },
   {
     id: "kompekan", title: "Kompekan", role: "AI competition & team platform", year: "2026",
@@ -559,17 +553,16 @@ const SELECTED_WORK = [
     summary: "An AI platform for students to discover competitions, extract rules from posters and guidebooks, ask questions with cited answers, and find eligible teammates.",
   },
   {
-    id: "zanomali", title: "Zanomali CTF", role: "CTF competition platform", year: "2026",
-    tags: ["Next.js", "MySQL", "CTF"],
-    cover: "previews/videos/zanomali-ctf.mp4",
-    summary: "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
+    id: "omnisect", title: "Omnisect", role: "Recon automation platform", year: "2026",
+    tags: ["React", "Recon", "Security"],
+    cover: "previews/videos/omnisect-v2.mp4",
+    summary: "An authorized reconnaissance dashboard that turns a domain or URL into live hosts, endpoints, technologies, prioritized findings, and exportable evidence.",
   },
   {
-    id: "taskrypt", title: "Taskrypt", role: "Escrow bounty platform", year: "2026",
-    tags: ["Next.js", "Solidity", "Web3"],
-    frame: "wide",
-    cover: "previews/videos/taskrypt2-13s.mp4",
-    summary: "A bounty and task marketplace where teams can lock rewards in escrow, review submissions, and move payouts through a clear smart-contract-backed workflow.",
+    id: "desa-sumberboto", title: "Web Profil Desa Sumberboto", role: "Official village website", year: "2026",
+    tags: ["WordPress", "PHP", "Web"],
+    cover: "previews/videos/desa-sumberboto.mp4",
+    summary: "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
   },
   {
     id: "evince", title: "Evince", role: "CTF cryptography workspace", year: "2026",
@@ -579,16 +572,23 @@ const SELECTED_WORK = [
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
   },
   {
+    id: "taskrypt", title: "Taskrypt", role: "Escrow bounty platform", year: "2026",
+    tags: ["Next.js", "Solidity", "Web3"],
+    frame: "wide",
+    cover: "previews/videos/taskrypt2-13s.mp4",
+    summary: "A bounty and task marketplace where teams can lock rewards in escrow, review submissions, and move payouts through a clear smart-contract-backed workflow.",
+  },
+  {
     id: "vaultx", title: "VaultX", role: "Encrypted password manager", year: "2026",
     tags: ["Python", "Security", "Desktop"],
     cover: "previews/videos/vaultx-10s.mp4",
     summary: "A local password vault with an encrypted core, password health views, generator tooling, audit surfaces, and a desktop UI built for practical day-to-day security.",
   },
   {
-    id: "desa-sumberboto", title: "Web Profil Desa Sumberboto", role: "Official village website", year: "2026",
-    tags: ["WordPress", "PHP", "Web"],
-    cover: "previews/videos/desa-sumberboto.mp4",
-    summary: "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
+    id: "rvscan", title: "RV Scan", role: "Rust malware scanner", year: "2026",
+    tags: ["Rust", "YARA-X", "Iced"],
+    cover: "previews/videos/rvscan-10s.mp4",
+    summary: "A Rust-powered desktop scanner with signature checks, YARA-X rules, scan history, and quarantine workflow.",
   },
 ];
 

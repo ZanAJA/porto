@@ -1,45 +1,23 @@
 {
   "projects": [
     {
-      "id": "omnisect",
-      "title": "Omnisect",
-      "role": "Recon automation platform",
+      "id": "zanomali",
+      "title": "Zanomali CTF",
+      "role": "CTF competition platform",
       "year": "2026",
-      "tags": ["React", "Recon", "Security"],
-      "archiveTags": ["Security"],
-      "github": "https://github.com/ZanAJA/Omnisect",
-      "cover": "previews/videos/omnisect-v2.mp4",
-      "summary": "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "React / Vite / Node backend" },
+      "tags": ["Next.js", "MySQL", "CTF"],
+      "archiveTags": ["Security", "CTF"],
+      "cover": "previews/videos/zanomali-ctf.mp4",
+      "summary": "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
+      "meta": { "Role": "Builder", "Timeline": "Aug 2026", "Team": "Solo", "Stack": "Next.js / React / MySQL / Vercel" },
       "sections": [
-        { "title": "The goal", "body": "Omnisect turns reconnaissance into a visible workflow so a scoped domain or URL can move through discovery, findings, diffing, and report output." },
-        { "title": "Product shape", "body": "The front end emphasizes target setup, phase tracking, prioritized findings, command actions, and report-ready evidence." },
-        { "title": "Preview source", "body": "The preview comes from the real Omnisect recording." }
+        { "title": "The goal", "body": "Zanomali CTF is a full competition platform where every challenge category is its own world: web, crypto, forensics, reverse, pwn, OSINT, and misc." },
+        { "title": "Platform features", "body": "Players register, form teams, solve challenges, unlock hints, and follow the scoreboard, while admins manage challenges, uploads, writeups, and actions from one console." },
+        { "title": "Deployment", "body": "Built with Next.js and MySQL, with a JSON fallback for local work, email verification through Resend, and production hosting on Vercel at zanomali.com." }
       ],
-      "stats": [["12", "pipeline phases"], ["React", "frontend"], ["reports", "export path"]],
-      "gallery": ["previews/videos/omnisect-v2.mp4", "previews/videos/taskrypt-10s.mp4"],
-      "quote": { "text": "Recon work gets easier when the state is visible.", "author": "Build note" },
-      "next": "rvscan"
-    },
-    {
-      "id": "rvscan",
-      "title": "RV Scan",
-      "role": "Rust malware scanner",
-      "year": "2026",
-      "tags": ["Rust", "YARA-X", "Iced"],
-      "archiveTags": ["Desktop", "Security"],
-      "github": "https://github.com/ZanAJA/RV-Scan",
-      "cover": "previews/videos/rvscan-10s.mp4",
-      "summary": "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Rust / Iced / YARA-X / SQLite" },
-      "sections": [
-        { "title": "The goal", "body": "RV Scan is a fast local scanner built around Rust and rule-based detection." },
-        { "title": "Core pieces", "body": "The project includes signatures, YARA rules, scan history, and quarantine logic so results can move from detection to review." },
-        { "title": "Preview source", "body": "The preview comes from the real RV Scan recording." }
-      ],
-      "stats": [["Rust", "engine"], ["YARA-X", "rules"], ["SQLite", "history"]],
-      "gallery": ["previews/videos/rvscan-10s.mp4"],
-      "quote": { "text": "The scanner side of my defensive tooling.", "author": "Build note" },
+      "stats": [["7", "challenge categories"], ["MySQL", "persistent data"], ["live", "zanomali.com"]],
+      "gallery": ["previews/videos/zanomali-ctf.mp4"],
+      "quote": { "text": "Every challenge is a new world.", "author": "Build note" },
       "next": "kompekan"
     },
     {
@@ -61,48 +39,47 @@
       "stats": [["Go", "Gin API"], ["AI", "poster extraction"], ["live", "kompekan.vercel.app"]],
       "gallery": ["previews/videos/kompekan.mp4"],
       "quote": { "text": "Find the competition, understand the rules, build the team.", "author": "Build note" },
-      "next": "zanomali"
+      "next": "omnisect"
     },
     {
-      "id": "zanomali",
-      "title": "Zanomali CTF",
-      "role": "CTF competition platform",
+      "id": "omnisect",
+      "title": "Omnisect",
+      "role": "Recon automation platform",
       "year": "2026",
-      "tags": ["Next.js", "MySQL", "CTF"],
-      "archiveTags": ["Security", "CTF"],
-      "cover": "previews/videos/zanomali-ctf.mp4",
-      "summary": "A galaxy-themed CTF platform with accounts, teams, challenges across seven categories, hints, live scoreboard, writeups, and an admin console.",
-      "meta": { "Role": "Builder", "Timeline": "Aug 2026", "Team": "Solo", "Stack": "Next.js / React / MySQL / Vercel" },
+      "tags": ["React", "Recon", "Security"],
+      "archiveTags": ["Security"],
+      "github": "https://github.com/ZanAJA/Omnisect",
+      "cover": "previews/videos/omnisect-v2.mp4",
+      "summary": "An authorized reconnaissance dashboard for target setup, scan phases, findings, history, and exportable evidence.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "React / Vite / Node backend" },
       "sections": [
-        { "title": "The goal", "body": "Zanomali CTF is a full competition platform where every challenge category is its own world: web, crypto, forensics, reverse, pwn, OSINT, and misc." },
-        { "title": "Platform features", "body": "Players register, form teams, solve challenges, unlock hints, and follow the scoreboard, while admins manage challenges, uploads, writeups, and actions from one console." },
-        { "title": "Deployment", "body": "Built with Next.js and MySQL, with a JSON fallback for local work, email verification through Resend, and production hosting on Vercel at zanomali.com." }
+        { "title": "The goal", "body": "Omnisect turns reconnaissance into a visible workflow so a scoped domain or URL can move through discovery, findings, diffing, and report output." },
+        { "title": "Product shape", "body": "The front end emphasizes target setup, phase tracking, prioritized findings, command actions, and report-ready evidence." },
+        { "title": "Preview source", "body": "The preview comes from the real Omnisect recording." }
       ],
-      "stats": [["7", "challenge categories"], ["MySQL", "persistent data"], ["live", "zanomali.com"]],
-      "gallery": ["previews/videos/zanomali-ctf.mp4"],
-      "quote": { "text": "Every challenge is a new world.", "author": "Build note" },
-      "next": "taskrypt"
+      "stats": [["12", "pipeline phases"], ["React", "frontend"], ["reports", "export path"]],
+      "gallery": ["previews/videos/omnisect-v2.mp4", "previews/videos/taskrypt-10s.mp4"],
+      "quote": { "text": "Recon work gets easier when the state is visible.", "author": "Build note" },
+      "next": "desa-sumberboto"
     },
     {
-      "id": "taskrypt",
-      "title": "Taskrypt",
-      "role": "Escrow bounty platform",
+      "id": "desa-sumberboto",
+      "title": "Web Profil Desa Sumberboto",
+      "role": "Official village website",
       "year": "2026",
-      "tags": ["Next.js", "Solidity", "Web3"],
-      "archiveTags": ["Web3"],
-      "frame": "wide",
-      "github": "https://github.com/ZanAJA/Taskrypt",
-      "cover": "previews/videos/taskrypt2-13s.mp4",
-      "summary": "An escrow-backed bounty and task platform built from the Bounty Things project and renamed Taskrypt for the portfolio.",
-      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Next.js / Solidity / Viem" },
+      "tags": ["WordPress", "PHP", "Web"],
+      "archiveTags": ["Web"],
+      "cover": "previews/videos/desa-sumberboto.mp4",
+      "summary": "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
+      "meta": { "Role": "Builder", "Timeline": "Jul - Aug 2026", "Team": "Solo", "Stack": "WordPress / custom PHP theme / Vercel" },
       "sections": [
-        { "title": "The goal", "body": "Taskrypt lets teams post funded tasks, receive claims or submissions, review work, and move payment through a clear escrow-backed lifecycle." },
-        { "title": "Smart-contract workflow", "body": "The product frames task state around funding, claiming, submitting, reviewing, paying, refunding, or disputing." },
-        { "title": "Preview source", "body": "The preview comes from the real Taskrypt recording." }
+        { "title": "The goal", "body": "Give Desa Sumberboto one tidy digital space for public services, village news, local potential, and community agendas." },
+        { "title": "Content structure", "body": "The site covers village history, geography, demographics, officials and institutions, service forms, news archives, photo and video galleries, UMKM promotion, and the village budget (APBDesa)." },
+        { "title": "Build and deployment", "body": "A custom WordPress theme built locally on XAMPP, then exported as a static site and deployed on Vercel under the sumberboto.web.id domain." }
       ],
-      "stats": [["4", "task states"], ["ETH/ERC-20", "reward paths"], ["Next.js", "front end"]],
-      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-v2.mp4"],
-      "quote": { "text": "Bounties feel safer when the payout path is explicit.", "author": "Build note" },
+      "stats": [["20+", "pages"], ["custom", "WordPress theme"], ["live", "sumberboto.web.id"]],
+      "gallery": ["previews/videos/desa-sumberboto.mp4"],
+      "quote": { "text": "Village services and stories in one digital space.", "author": "Build note" },
       "next": "evince"
     },
     {
@@ -125,6 +102,28 @@
       "stats": [["300+", "detected formats"], ["WebGPU", "hash acceleration"], ["3", "main workspaces"]],
       "gallery": ["previews/videos/evince.mp4"],
       "quote": { "text": "Identify, crack, and solve without sending anything to the cloud.", "author": "Build note" },
+      "next": "taskrypt"
+    },
+    {
+      "id": "taskrypt",
+      "title": "Taskrypt",
+      "role": "Escrow bounty platform",
+      "year": "2026",
+      "tags": ["Next.js", "Solidity", "Web3"],
+      "archiveTags": ["Web3"],
+      "frame": "wide",
+      "github": "https://github.com/ZanAJA/Taskrypt",
+      "cover": "previews/videos/taskrypt2-13s.mp4",
+      "summary": "An escrow-backed bounty and task platform built from the Bounty Things project and renamed Taskrypt for the portfolio.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Next.js / Solidity / Viem" },
+      "sections": [
+        { "title": "The goal", "body": "Taskrypt lets teams post funded tasks, receive claims or submissions, review work, and move payment through a clear escrow-backed lifecycle." },
+        { "title": "Smart-contract workflow", "body": "The product frames task state around funding, claiming, submitting, reviewing, paying, refunding, or disputing." },
+        { "title": "Preview source", "body": "The preview comes from the real Taskrypt recording." }
+      ],
+      "stats": [["4", "task states"], ["ETH/ERC-20", "reward paths"], ["Next.js", "front end"]],
+      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-v2.mp4"],
+      "quote": { "text": "Bounties feel safer when the payout path is explicit.", "author": "Build note" },
       "next": "vaultx"
     },
     {
@@ -146,27 +145,28 @@
       "stats": [["video", "real capture"], ["5", "main views"], ["local", "vault workflow"]],
       "gallery": ["previews/videos/vaultx-10s.mp4"],
       "quote": { "text": "The password workflow stays local and visible.", "author": "Build note" },
-      "next": "desa-sumberboto"
+      "next": "rvscan"
     },
     {
-      "id": "desa-sumberboto",
-      "title": "Web Profil Desa Sumberboto",
-      "role": "Official village website",
+      "id": "rvscan",
+      "title": "RV Scan",
+      "role": "Rust malware scanner",
       "year": "2026",
-      "tags": ["WordPress", "PHP", "Web"],
-      "archiveTags": ["Web"],
-      "cover": "previews/videos/desa-sumberboto.mp4",
-      "summary": "The official website of Desa Sumberboto, Blitar: village profile, government, public services, news, gallery, local MSMEs, and APBDesa in one place.",
-      "meta": { "Role": "Builder", "Timeline": "Jul - Aug 2026", "Team": "Solo", "Stack": "WordPress / custom PHP theme / Vercel" },
+      "tags": ["Rust", "YARA-X", "Iced"],
+      "archiveTags": ["Desktop", "Security"],
+      "github": "https://github.com/ZanAJA/RV-Scan",
+      "cover": "previews/videos/rvscan-10s.mp4",
+      "summary": "A Rust-powered malware scanner with signatures, YARA-X rules, history, and quarantine-oriented workflow.",
+      "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Rust / Iced / YARA-X / SQLite" },
       "sections": [
-        { "title": "The goal", "body": "Give Desa Sumberboto one tidy digital space for public services, village news, local potential, and community agendas." },
-        { "title": "Content structure", "body": "The site covers village history, geography, demographics, officials and institutions, service forms, news archives, photo and video galleries, UMKM promotion, and the village budget (APBDesa)." },
-        { "title": "Build and deployment", "body": "A custom WordPress theme built locally on XAMPP, then exported as a static site and deployed on Vercel under the sumberboto.web.id domain." }
+        { "title": "The goal", "body": "RV Scan is a fast local scanner built around Rust and rule-based detection." },
+        { "title": "Core pieces", "body": "The project includes signatures, YARA rules, scan history, and quarantine logic so results can move from detection to review." },
+        { "title": "Preview source", "body": "The preview comes from the real RV Scan recording." }
       ],
-      "stats": [["20+", "pages"], ["custom", "WordPress theme"], ["live", "sumberboto.web.id"]],
-      "gallery": ["previews/videos/desa-sumberboto.mp4"],
-      "quote": { "text": "Village services and stories in one digital space.", "author": "Build note" },
-      "next": "omnisect"
+      "stats": [["Rust", "engine"], ["YARA-X", "rules"], ["SQLite", "history"]],
+      "gallery": ["previews/videos/rvscan-10s.mp4"],
+      "quote": { "text": "The scanner side of my defensive tooling.", "author": "Build note" },
+      "next": "zanomali"
     }
   ],
   "journal": [
