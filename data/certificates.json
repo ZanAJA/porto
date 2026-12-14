@@ -85,6 +85,18 @@
       "category": "competition"
     },
     {
+      "title": "ARA 6.0 Capture The Flag",
+      "issuer": "HMIT Institut Teknologi Sepuluh Nopember",
+      "date": "22 Feb 2025",
+      "area": "CTF · Participant",
+      "summary": "Participant in the ARA 6.0 Capture The Flag competition, 9 to 22 February 2025.",
+      "credentialId": "",
+      "pdf": "certificates/ara6-2025.jpg",
+      "preview": "certificates/previews/ara6-2025.jpg",
+      "previewRatio": "1400 / 998",
+      "category": "competition"
+    },
+    {
       "title": "TECHCOMFEST 2025 Capture The Flag",
       "issuer": "TECHCOMFEST 2025",
       "date": "20 Jan 2025",
@@ -133,6 +145,18 @@
       "category": "competition"
     },
     {
+      "title": "Hology 7.0 Capture The Flag",
+      "issuer": "Filkom Universitas Brawijaya",
+      "date": "Nov 2024",
+      "area": "CTF · Participant",
+      "summary": "Participant in the Hology 7.0 CTF, \"ICT for Human Capital Development\", September to November 2024.",
+      "credentialId": "",
+      "pdf": "certificates/hology7-2024.pdf",
+      "preview": "certificates/previews/hology7-2024.jpg",
+      "previewRatio": "1400 / 989",
+      "category": "competition"
+    },
+    {
       "title": "Web Application Pentesting",
       "issuer": "TryHackMe",
       "date": "21 May 2026",
@@ -157,18 +181,6 @@
       "category": "course"
     },
     {
-      "title": "Cyber Security 101",
-      "issuer": "TryHackMe",
-      "date": "14 Aug 2025",
-      "area": "Cybersecurity",
-      "summary": "Core cybersecurity training across defensive concepts, common attack paths, and hands-on security fundamentals.",
-      "credentialId": "THM-QFB0XXRQCM",
-      "pdf": "certificates/THM-Cysec101.pdf",
-      "preview": "certificates/previews/cyber-security-101.png",
-      "previewRatio": "1560 / 1105",
-      "category": "course"
-    },
-    {
       "title": "Web Fundamentals",
       "issuer": "TryHackMe",
       "date": "29 Aug 2025",
@@ -181,6 +193,30 @@
       "category": "course"
     },
     {
+      "title": "Cyber Security 101",
+      "issuer": "TryHackMe",
+      "date": "14 Aug 2025",
+      "area": "Cybersecurity",
+      "summary": "Core cybersecurity training across defensive concepts, common attack paths, and hands-on security fundamentals.",
+      "credentialId": "THM-QFB0XXRQCM",
+      "pdf": "certificates/THM-Cysec101.pdf",
+      "preview": "certificates/previews/cyber-security-101.png",
+      "previewRatio": "1560 / 1105",
+      "category": "course"
+    },
+    {
+      "title": "Blockchain Fundamentals",
+      "issuer": "101 Blockchains",
+      "date": "16 May 2025",
+      "area": "Blockchain",
+      "summary": "Professional training course on blockchain concepts, consensus, smart contracts, and real-world use cases.",
+      "credentialId": "",
+      "pdf": "certificates/101-blockchain-fundamentals.pdf",
+      "preview": "certificates/previews/101-blockchain-fundamentals.jpg",
+      "previewRatio": "1400 / 989",
+      "category": "course"
+    },
+    {
       "title": "Pre Security",
       "issuer": "TryHackMe",
       "date": "22 Feb 2025",
@@ -190,6 +226,150 @@
       "pdf": "certificates/THM Pre Security Certificate.pdf",
       "preview": "certificates/previews/pre-security.png",
       "previewRatio": "1560 / 1105",
+      "category": "course"
+    },
+    {
+      "title": "Introduction to Information Security",
+      "issuer": "Cyber Academy",
+      "date": "11 Feb 2025",
+      "area": "Security Basics",
+      "summary": "Course on core information security principles, threats, and controls.",
+      "credentialId": "",
+      "pdf": "certificates/cyberacademy-intro-infosec.pdf",
+      "preview": "certificates/previews/cyberacademy-intro-infosec.jpg",
+      "previewRatio": "1400 / 990",
+      "category": "course"
+    },
+    {
+      "title": "Web Penetration Testing",
+      "issuer": "Cyber Academy",
+      "date": "4 Feb 2025",
+      "area": "Web AppSec",
+      "summary": "Course on testing web applications for common vulnerabilities.",
+      "credentialId": "",
+      "pdf": "certificates/cyberacademy-web-pentest.pdf",
+      "preview": "certificates/previews/cyberacademy-web-pentest.jpg",
+      "previewRatio": "1400 / 990",
+      "category": "course"
+    },
+    {
+      "title": "Classical Cryptography for Beginner",
+      "issuer": "Cyber Academy",
+      "date": "2 Feb 2025",
+      "area": "Cryptography",
+      "summary": "Course on classical ciphers and how to analyze and break them.",
+      "credentialId": "",
+      "pdf": "certificates/cyberacademy-classical-crypto.pdf",
+      "preview": "certificates/previews/cyberacademy-classical-crypto.jpg",
+      "previewRatio": "1400 / 990",
+      "category": "course"
+    },
+    {
+      "title": "Cyber Security: From Beginner to Expert",
+      "issuer": "Udemy · Logix Academy",
+      "date": "1 Feb 2025",
+      "area": "Cybersecurity",
+      "summary": "Seven-hour course covering cybersecurity fundamentals through advanced topics.",
+      "credentialId": "",
+      "pdf": "certificates/Cyber Security From Beginner to Expert.pdf",
+      "preview": "certificates/previews/udemy-cybersecurity-beginner-expert.jpg",
+      "previewRatio": "1400 / 1041",
+      "category": "course"
+    },
+    {
+      "title": "Mastering Ethical Hacking Challenges: CTF V1",
+      "issuer": "Udemy",
+      "date": "5 Oct 2024",
+      "area": "CTF Practice",
+      "summary": "Hands-on Capture The Flag challenges for practicing ethical hacking techniques.",
+      "credentialId": "",
+      "pdf": "certificates/Mastering Ethical Hacking Challenge.pdf",
+      "preview": "certificates/previews/udemy-mastering-ethical-hacking-ctf.jpg",
+      "previewRatio": "1400 / 1041",
+      "category": "course"
+    },
+    {
+      "title": "Ethical Hacker",
+      "issuer": "Cisco Networking Academy",
+      "date": "27 Sep 2024",
+      "area": "Pentesting",
+      "summary": "Penetration testing methodology, social engineering, and exploiting network, web, and IoT targets.",
+      "credentialId": "",
+      "pdf": "certificates/cisco-ethical-hacker.pdf",
+      "preview": "certificates/previews/cisco-ethical-hacker.jpg",
+      "previewRatio": "1400 / 1082",
+      "category": "course"
+    },
+    {
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "date": "12 Sep 2024",
+      "area": "Cybersecurity",
+      "summary": "Cyber threats, attacks, and vulnerabilities, and how organizations defend against them.",
+      "credentialId": "",
+      "pdf": "certificates/cisco-intro-cybersecurity.pdf",
+      "preview": "certificates/previews/cisco-intro-cybersecurity.jpg",
+      "previewRatio": "1400 / 1082",
+      "category": "course"
+    },
+    {
+      "title": "Belajar Dasar Manajemen Proyek",
+      "issuer": "Dicoding",
+      "date": "11 Sep 2024",
+      "area": "Project Management",
+      "summary": "Fundamentals of planning, running, and tracking software projects.",
+      "credentialId": "",
+      "pdf": "certificates/dicoding-manajemen-proyek.pdf",
+      "preview": "certificates/previews/dicoding-manajemen-proyek.jpg",
+      "previewRatio": "1400 / 990",
+      "category": "course"
+    },
+    {
+      "title": "Java (Basic)",
+      "issuer": "HackerRank",
+      "date": "9 Sep 2024",
+      "area": "Programming",
+      "summary": "Passed the HackerRank Java (Basic) skill certification test.",
+      "credentialId": "",
+      "pdf": "certificates/hackerrank-java-basic.pdf",
+      "preview": "certificates/previews/hackerrank-java-basic.jpg",
+      "previewRatio": "1400 / 1067",
+      "category": "course"
+    },
+    {
+      "title": "Belajar Dasar AI",
+      "issuer": "Dicoding",
+      "date": "7 Sep 2024",
+      "area": "AI",
+      "summary": "Introductory course on artificial intelligence and machine learning concepts.",
+      "credentialId": "",
+      "pdf": "certificates/dicoding-dasar-ai.pdf",
+      "preview": "certificates/previews/dicoding-dasar-ai.jpg",
+      "previewRatio": "1400 / 990",
+      "category": "course"
+    },
+    {
+      "title": "Fundamental Algoritma",
+      "issuer": "Coding Studio",
+      "date": "5 Sep 2024",
+      "area": "Algorithms",
+      "summary": "Online course on algorithm fundamentals and problem solving.",
+      "credentialId": "",
+      "pdf": "certificates/codingstudio-fundamental-algoritma.pdf",
+      "preview": "certificates/previews/codingstudio-fundamental-algoritma.jpg",
+      "previewRatio": "1400 / 1082",
+      "category": "course"
+    },
+    {
+      "title": "Memulai Pemrograman dengan Java",
+      "issuer": "Dicoding",
+      "date": "3 Sep 2024",
+      "area": "Programming",
+      "summary": "Introductory Java programming course covering syntax, OOP, and core APIs.",
+      "credentialId": "",
+      "pdf": "certificates/dicoding-java.pdf",
+      "preview": "certificates/previews/dicoding-java.jpg",
+      "previewRatio": "1400 / 990",
       "category": "course"
     }
   ]
