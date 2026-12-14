@@ -101,7 +101,7 @@ const mediaHtml = (p) => {
   const fitClass = contained ? 'object-contain' : 'object-cover';
   const fitStyle = contained ? 'object-fit:contain;background:#000;' : 'object-fit:cover;';
   return /\.(mp4|webm|mov)$/i.test(p.cover)
-    ? `<video src="${p.cover}" aria-label="${p.title} preview" class="block w-full h-full ${fitClass} transition-transform duration-700 group-hover:scale-[1.03]" style="${fitStyle}" autoplay muted loop playsinline preload="metadata" data-critical-media="true" ontimeupdate="if (this.currentTime >= 10) { this.currentTime = 0; const p = this.play(); if (p && p.catch) p.catch(function(){}); }"></video>`
+    ? `<video src="${p.cover.replace('/previews/videos/', '/previews/videos/sm/')}" aria-label="${p.title} preview" class="block w-full h-full ${fitClass} transition-transform duration-700 group-hover:scale-[1.03]" style="${fitStyle}" autoplay muted loop playsinline preload="metadata" data-critical-media="true" ontimeupdate="if (this.currentTime >= 10) { this.currentTime = 0; const p = this.play(); if (p && p.catch) p.catch(function(){}); }"></video>`
     : `<img src="${p.cover}" alt="${p.title}" class="block w-full h-full ${fitClass} transition-transform duration-700 group-hover:scale-[1.03]" style="${fitStyle}" data-critical-media="true" />`;
 };
 
@@ -123,8 +123,23 @@ function render(filter) {
       </a>
     `);
   });
+  observeArchiveVideos();
   window.__portfolioReady = true;
   window.dispatchEvent(new Event('portfolio:ready'));
+}
+
+// Pause previews that are off screen so the grid doesn't decode every video at once.
+let archiveVideoObserver = null;
+function observeArchiveVideos() {
+  if (!('IntersectionObserver' in window)) return;
+  if (archiveVideoObserver) archiveVideoObserver.disconnect();
+  archiveVideoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      if (isIntersecting) { const p = target.play(); if (p && p.catch) p.catch(() => {}); }
+      else target.pause();
+    });
+  }, { rootMargin: '150px 0px' });
+  grid.querySelectorAll('video').forEach((v) => archiveVideoObserver.observe(v));
 }
 
 document.querySelectorAll('.filter-btn').forEach(btn => {

@@ -71,6 +71,9 @@ function SectionHeader({ eyebrow, title, subtext, action }) {
 // ----- shared data -----
 const PREVIEW_LIMIT_SECONDS = 10;
 const PREVIEW_LOAD_MARGIN = "1200px 420px";
+const PREVIEW_PLAY_MARGIN = "150px 80px";
+// Smaller 640x360 copies for small cards (marquee); full 720p stays for the project grid.
+const smallPreview = (src) => (src && /^previews\/videos\/[^/]+\.mp4$/.test(src) ? src.replace("previews/videos/", "previews/videos/sm/") : src);
 const projectFrameClass = (project) => project?.frame === "wide" ? "aspect-[1270/548]" : "aspect-video";
 const projectMediaClass = (project) => project?.frame === "wide"
   ? "block w-full h-full object-contain bg-black"
@@ -131,6 +134,26 @@ function ProjectMedia({ src, label, className = "block w-full h-full object-cove
     observer.observe(el);
     return () => observer.disconnect();
   }, [isVideo, shouldLoad]);
+
+  // Only decode videos that are on screen: pause the rest so dozens of previews don't play at once.
+  useEffect(() => {
+    if (!isVideo || !shouldLoad || isStaticFrame) return;
+    const el = mediaRef.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          const play = el.play();
+          if (play && play.catch) play.catch(() => {});
+        } else {
+          el.pause();
+        }
+      },
+      { rootMargin: PREVIEW_PLAY_MARGIN }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [isVideo, shouldLoad, isStaticFrame]);
 
   const showStaticFrame = (event) => {
     const video = event.currentTarget;
@@ -336,7 +359,7 @@ function ProjectMarquee({ projects = PROJECT_PREVIEWS }) {
         <div ref={trackRef} className="flex will-change-transform" style={{ width: "max-content" }}>
           {items.map((p, i) => (
             <div key={i} className={`${p.frame === "wide" ? "h-[210px] w-[490px] sm:h-[300px] sm:w-[700px] md:h-[360px] md:w-[840px]" : "h-[210px] w-[360px] sm:h-[300px] sm:w-[540px] md:h-[360px] md:w-[640px]"} mx-2 sm:mx-3 rounded-2xl shadow-lg shrink-0 overflow-hidden border border-slate-200/10`}>
-              <ProjectMedia src={p.cover} label={p.label} className={projectMediaClass(p)} />
+              <ProjectMedia src={smallPreview(p.cover)} label={p.label} className={projectMediaClass(p)} />
             </div>
           ))}
         </div>
