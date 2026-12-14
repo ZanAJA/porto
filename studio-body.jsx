@@ -184,8 +184,8 @@ const PROJECT_PREVIEWS = [
   { label: "Kompekan", cover: "previews/videos/kompekan.mp4" },
   { label: "Omnisect",            cover: "previews/videos/omnisect-v2.mp4" },
   { label: "Web Profil Desa Sumberboto", cover: "previews/videos/desa-sumberboto.mp4" },
-  { label: "Evince",              cover: "previews/videos/evince.mp4",        frame: "wide" },
-  { label: "Taskrypt",            cover: "previews/videos/taskrypt2-13s.mp4", frame: "wide" },
+  { label: "Evince",              cover: "previews/videos/evince-v2.mp4" },
+  { label: "Taskrypt",            cover: "previews/videos/taskrypt-v2.mp4" },
   { label: "VaultX",              cover: "previews/videos/vaultx-10s.mp4" },
   { label: "RV Scan",             cover: "previews/videos/rvscan-10s.mp4" },
 ];
@@ -567,15 +567,13 @@ const SELECTED_WORK = [
   {
     id: "evince", title: "Evince", role: "CTF cryptography workspace", year: "2026",
     tags: ["JavaScript", "CTF", "Security"],
-    frame: "wide",
-    cover: "previews/videos/evince.mp4",
+    cover: "previews/videos/evince-v2.mp4",
     summary: "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
   },
   {
     id: "taskrypt", title: "Taskrypt", role: "Escrow bounty platform", year: "2026",
     tags: ["Next.js", "Solidity", "Web3"],
-    frame: "wide",
-    cover: "previews/videos/taskrypt2-13s.mp4",
+    cover: "previews/videos/taskrypt-v2.mp4",
     summary: "A bounty and task marketplace where teams can lock rewards in escrow, review submissions, and move payouts through a clear smart-contract-backed workflow.",
   },
   {
@@ -645,7 +643,7 @@ function SelectedWork({ projects = SELECTED_WORK }) {
 
 const JOURNAL = [
   { title: "Omnisect turns recon into a dashboard",                status: "Shipped",     summary: "Authorized attack-surface mapping with targets, findings, history, and reports.", date: "May 2026",     img: "previews/videos/omnisect-v2.mp4", projectId: "omnisect" },
-  { title: "Taskrypt packages bounties around escrow",             status: "In progress", summary: "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", date: "Now building", img: "previews/videos/taskrypt-10s.mp4", projectId: "taskrypt" },
+  { title: "Taskrypt packages bounties around escrow",             status: "In progress", summary: "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", date: "Now building", img: "previews/videos/taskrypt-v2.mp4", projectId: "taskrypt" },
   { title: "VaultX keeps the password workflow local",             status: "Shipped",     summary: "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", date: "May 2026",     img: "previews/videos/vaultx-10s.mp4", projectId: "vaultx" },
 ];
 

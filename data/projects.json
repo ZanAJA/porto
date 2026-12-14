@@ -60,7 +60,7 @@
         { "title": "Preview source", "body": "The preview comes from the real Omnisect recording." }
       ],
       "stats": [["12", "pipeline phases"], ["React", "frontend"], ["reports", "export path"]],
-      "gallery": ["previews/videos/omnisect-v2.mp4", "previews/videos/taskrypt-10s.mp4"],
+      "gallery": ["previews/videos/omnisect-v2.mp4", "previews/videos/taskrypt-v2.mp4"],
       "quote": { "text": "Recon work gets easier when the state is visible.", "author": "Build note" },
       "next": "desa-sumberboto"
     },
@@ -92,9 +92,8 @@
       "year": "2026",
       "tags": ["JavaScript", "CTF", "Security"],
       "archiveTags": ["Security"],
-      "frame": "wide",
       "github": "https://github.com/ZanAJA/Evince",
-      "cover": "previews/videos/evince.mp4",
+      "cover": "previews/videos/evince-v2.mp4",
       "summary": "A local-first browser tool for CTF and crypto work — auto-identifies 300+ formats, cracks hashes, and solves classical ciphers and encodings.",
       "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "HTML / JS / FastAPI / WebGPU" },
       "sections": [
@@ -103,7 +102,7 @@
         { "title": "AI advisor", "body": "A built-in FAB chatbot lets you ask questions about hashes, ciphers, or CTF tactics using your own API key — Anthropic, OpenAI, or Google." }
       ],
       "stats": [["300+", "detected formats"], ["WebGPU", "hash acceleration"], ["3", "main workspaces"]],
-      "gallery": ["previews/videos/evince.mp4"],
+      "gallery": ["previews/videos/evince-v2.mp4"],
       "quote": { "text": "Identify, crack, and solve without sending anything to the cloud.", "author": "Build note" },
       "next": "taskrypt"
     },
@@ -115,9 +114,8 @@
       "year": "2026",
       "tags": ["Next.js", "Solidity", "Web3"],
       "archiveTags": ["Web3"],
-      "frame": "wide",
       "github": "https://github.com/ZanAJA/Taskrypt",
-      "cover": "previews/videos/taskrypt2-13s.mp4",
+      "cover": "previews/videos/taskrypt-v2.mp4",
       "summary": "An escrow-backed bounty and task platform built from the Bounty Things project and renamed Taskrypt for the portfolio.",
       "meta": { "Role": "Builder", "Timeline": "May 2026", "Team": "Solo", "Stack": "Next.js / Solidity / Viem" },
       "sections": [
@@ -126,7 +124,7 @@
         { "title": "Preview source", "body": "The preview comes from the real Taskrypt recording." }
       ],
       "stats": [["4", "task states"], ["ETH/ERC-20", "reward paths"], ["Next.js", "front end"]],
-      "gallery": ["previews/videos/taskrypt2-13s.mp4", "previews/videos/omnisect-v2.mp4"],
+      "gallery": ["previews/videos/taskrypt-v2.mp4", "previews/videos/omnisect-v2.mp4"],
       "quote": { "text": "Bounties feel safer when the payout path is explicit.", "author": "Build note" },
       "next": "vaultx"
     },
@@ -178,8 +176,8 @@
     { "title": "Kompekan reads competition posters with AI", "status": "In progress", "summary": "Poster extraction, cited AI chat, and eligibility-aware teammate matching.", "date": "Dec 2026", "img": "previews/videos/kompekan.mp4", "projectId": "kompekan" },
     { "title": "Zanomali CTF goes live", "status": "Shipped", "summary": "Galaxy-themed CTF platform with teams, hints, scoreboard, writeups, and admin tooling.", "date": "Aug 2026", "img": "previews/videos/zanomali-ctf.mp4", "projectId": "zanomali" },
     { "title": "Omnisect turns recon into a dashboard", "status": "Shipped", "summary": "Authorized attack-surface mapping with targets, findings, history, and reports.", "date": "May 2026", "img": "previews/videos/omnisect-v2.mp4", "projectId": "omnisect" },
-    { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt2-13s.mp4", "projectId": "taskrypt" },
-    { "title": "Evince identifies and solves CTF crypto", "status": "In progress", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince.mp4", "projectId": "evince" },
+    { "title": "Taskrypt packages bounties around escrow", "status": "In progress", "summary": "Next.js and Solidity flow for funded tasks, submissions, review, and payout states.", "date": "Now building", "img": "previews/videos/taskrypt-v2.mp4", "projectId": "taskrypt" },
+    { "title": "Evince identifies and solves CTF crypto", "status": "In progress", "summary": "Local-first workspace with 300+ format detection, hash cracking, and a full cryptography solver.", "date": "May 2026", "img": "previews/videos/evince-v2.mp4", "projectId": "evince" },
     { "title": "VaultX keeps the password workflow local", "status": "Shipped", "summary": "Encrypted vault, generator, health checks, audit screens, and desktop packaging.", "date": "May 2026", "img": "previews/videos/vaultx-10s.mp4", "projectId": "vaultx" }
   ],
   "stats": [
