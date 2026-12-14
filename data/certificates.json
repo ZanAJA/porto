@@ -337,18 +337,6 @@
       "category": "course"
     },
     {
-      "title": "Java (Basic)",
-      "issuer": "HackerRank",
-      "date": "9 Sep 2024",
-      "area": "Programming",
-      "summary": "Passed the HackerRank Java (Basic) skill certification test.",
-      "credentialId": "",
-      "pdf": "certificates/hackerrank-java-basic.pdf",
-      "preview": "certificates/previews/hackerrank-java-basic.jpg",
-      "previewRatio": "1400 / 1067",
-      "category": "course"
-    },
-    {
       "title": "Belajar Dasar AI",
       "issuer": "Dicoding",
       "date": "7 Sep 2024",
@@ -358,18 +346,6 @@
       "pdf": "certificates/dicoding-dasar-ai.pdf",
       "preview": "certificates/previews/dicoding-dasar-ai.jpg",
       "previewRatio": "1400 / 990",
-      "category": "course"
-    },
-    {
-      "title": "Fundamental Algoritma",
-      "issuer": "Coding Studio",
-      "date": "5 Sep 2024",
-      "area": "Algorithms",
-      "summary": "Online course on algorithm fundamentals and problem solving.",
-      "credentialId": "",
-      "pdf": "certificates/codingstudio-fundamental-algoritma.pdf",
-      "preview": "certificates/previews/codingstudio-fundamental-algoritma.jpg",
-      "previewRatio": "1400 / 1082",
       "category": "course"
     },
     {
