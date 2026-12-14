@@ -487,13 +487,10 @@ function CertificateTrack({ certificates, baseSpeed = 0.8 }) {
   );
 }
 
-function CertificateGroupHeader({ label, count, description }) {
+function CertificateGroupHeader({ label, description }) {
   return (
     <div className="max-w-[1400px] mx-auto px-1 sm:px-2 mb-5">
-      <div className="flex items-baseline gap-3">
-        <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.24em] sm:tracking-[0.3em]">{label}</span>
-        <span className="text-[10px] font-semibold text-slate-400 tabular-nums">{String(count).padStart(2, "0")}</span>
-      </div>
+      <span className="text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-[0.24em] sm:tracking-[0.3em]">{label}</span>
       <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed text-slate-500 max-w-xl">{description}</p>
     </div>
   );
@@ -509,7 +506,6 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
         <div className="mb-12 md:mb-16">
           <CertificateGroupHeader
             label="Competition certificates"
-            count={competitions.length}
             description="CTF and coding competitions I've entered, from national campus events to international CTFs."
           />
           <CertificateTrack certificates={competitions} />
@@ -519,7 +515,6 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
         <div>
           <CertificateGroupHeader
             label="Courses & learning paths"
-            count={courses.length}
             description="TryHackMe learning paths that support the security projects in this portfolio."
           />
           <CertificateTrack certificates={courses} baseSpeed={0.6} />
