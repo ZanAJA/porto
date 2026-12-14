@@ -3,6 +3,7 @@
     {
       "id": "zanomali",
       "title": "Zanomali CTF",
+      "live": "https://zanomali.com",
       "role": "CTF competition platform",
       "year": "2026",
       "tags": ["Next.js", "MySQL", "CTF"],
@@ -23,6 +24,7 @@
     {
       "id": "kompekan",
       "title": "Kompekan",
+      "live": "https://kompekan.vercel.app",
       "role": "AI competition & team platform",
       "year": "2026",
       "tags": ["React", "Go", "AI"],
@@ -65,6 +67,7 @@
     {
       "id": "desa-sumberboto",
       "title": "Web Profil Desa Sumberboto",
+      "live": "https://desa-sumberboto.vercel.app",
       "role": "Official village website",
       "year": "2026",
       "tags": ["WordPress", "PHP", "Web"],
@@ -107,6 +110,7 @@
     {
       "id": "taskrypt",
       "title": "Taskrypt",
+      "live": "https://taskrypt.vercel.app",
       "role": "Escrow bounty platform",
       "year": "2026",
       "tags": ["Next.js", "Solidity", "Web3"],
