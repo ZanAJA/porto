@@ -157,6 +157,18 @@
       "category": "competition"
     },
     {
+      "category": "course",
+      "title": "100 Days of Code: The Complete Python Pro Bootcamp",
+      "issuer": "Udemy · Dr. Angela Yu",
+      "date": "13 Jun 2026",
+      "area": "Programming",
+      "summary": "57-hour Python bootcamp covering scripting, automation, web development, and data work through 100 daily projects.",
+      "pdf": "certificates/udemy-100-days-of-code-python.pdf",
+      "preview": "certificates/previews/udemy-100-days-of-code-python.jpg",
+      "previewRatio": "1400 / 1041",
+      "credentialId": ""
+    },
+    {
       "title": "Web Application Pentesting",
       "issuer": "TryHackMe",
       "date": "21 May 2026",
