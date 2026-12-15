@@ -253,7 +253,7 @@ function ProjectMarquee({ projects = PROJECT_PREVIEWS }) {
 
   const trackRef = React.useRef(null);
   const posRef = React.useRef(0);
-  const baseSpeed = 1.2; // px per frame
+  const baseSpeed = -1.2; // px per frame (negative = moves right; alternates with the marquees above/below)
   const speedRef = React.useRef(baseSpeed);
   const pausedRef = React.useRef(false);
   const rafRef = React.useRef(null);
@@ -554,7 +554,7 @@ function CertificateMarquee({ certificates = CERTIFICATES }) {
             label="Courses & learning paths"
             description="Courses and learning paths from TryHackMe, Cisco, Dicoding, Udemy, and others that back up the security work in this portfolio."
           />
-          <CertificateTrack certificates={courses} baseSpeed={0.6} />
+          <CertificateTrack certificates={courses} baseSpeed={-0.6} />
         </div>
       ) : null}
     </section>
